@@ -11,11 +11,12 @@ intro: What to expect before your booking, how access works on the day, and the 
   <a class="button button--secondary" href="/hire/availability/">Check availability</a>
 </p>
 
-Save the guide to your phone or print a copy to take with you on the day.
+Keep a copy of the guide on your phone or print it before you travel.
 
 ## Before your hire
 
-- Access codes and an emergency contact number are normally emailed around three weeks before your hire date.
+- We normally email your access codes about three weeks before your hire. Keep them private.
+- For help during your hire, [message us on WhatsApp](#help-on-the-day).
 - Let the bookings co-ordinator know in advance if you need extra crockery, round tables or access to the locked corridor and storage rooms.
 - Larger bookings may be asked for an **£80 damage deposit**, invoiced with the hire charge and returned after the booking once breakages have been checked.
 

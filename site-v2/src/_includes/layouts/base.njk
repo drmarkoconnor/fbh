@@ -30,6 +30,24 @@
 	{% include "partials/header.njk" %}
 	<main id="main">{{ content | safe }}</main>
 	{% include "partials/footer.njk" %}
+	<dialog class="hub-dialog day-dialog" id="day-dialog" aria-labelledby="day-title">
+		<form method="dialog"><button class="icon-btn" aria-label="Close help" autofocus><i class="ico close-icon"></i></button></form>
+		<p class="eyebrow">For hirers</p>
+		<h2 id="day-title">Help on the day</h2>
+		{% include "partials/day-help.njk" %}
+	</dialog>
+	<dialog class="hub-dialog" id="whatsapp-draft" aria-labelledby="draft-title">
+		<form method="dialog"><button class="icon-btn" aria-label="Close message"><i class="ico close-icon"></i></button></form>
+		<h2 id="draft-title">Message the Hub</h2>
+		<p id="draft-hint">Copy your message, then paste it into the Flax Bourton Village Hub chat. Leave out any access codes.</p>
+		<label for="draft-text" class="sr-only">Your WhatsApp message</label>
+		<textarea class="search-input" id="draft-text" rows="4" maxlength="1000" aria-describedby="draft-hint"></textarea>
+		<p id="copy-status" role="status"></p>
+		<div class="actions">
+			<button type="button" class="button button--secondary" data-copy-draft>Copy message</button>
+			<a class="button button--primary" href="{{ site.whatsappUrl }}" target="_blank" rel="noopener noreferrer"><i class="ico wa-icon"></i> Open WhatsApp <i class="ico external-icon"></i></a>
+		</div>
+	</dialog>
 	<dialog class="hub-dialog" id="site-search" aria-labelledby="search-label">
 		<form method="dialog"><button class="icon-btn" aria-label="Close search"><i class="ico close-icon"></i></button></form>
 		<h2 id="search-label">Search the Hub</h2>

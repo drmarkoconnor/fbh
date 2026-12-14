@@ -17,7 +17,7 @@
 			"url": "/activities/"
 		},
 		{
-			"label": "FAQs & help",
+			"label": "FAQs",
 			"url": "/faqs/"
 		},
 		{
@@ -28,7 +28,6 @@
 	"social": {
 		"twitter": "https://twitter.com/FlaxHub"
 	},
-	"whatsappUrl": "https://wa.me/447825481330",
-	"whatsappDisplay": "07825 481330",
+	"whatsappUrl": "https://wa.me/message/FPPQW4O6NWC5D1",
 	"address": "Old Weston Road, Flax Bourton, BS48 1UR"
 }

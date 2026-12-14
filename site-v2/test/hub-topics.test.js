@@ -63,6 +63,7 @@ test("all website questions and WhatsApp prefills have the same approved respons
 			title: item.faqTitle, text: item.faqAnswer,
 			links: item.links, needsTeam: item.needsTeam
 		}
+		if (item.id === "on-the-day") expected.onTheDay = true
 		assert.equal(typeof item.needsTeam, "boolean")
 		assert.ok(item.links.length)
 		assert.doesNotMatch(item.faqAnswer, /<|>|\b\d{4,}\b/)
@@ -118,5 +119,22 @@ test("missing or unusable FAQ data fails safely", () => {
 			{faqQuestion:"Kitchen",faqTitle:"Kitchen",faqAnswer:"Foo",links:[["bad","//example.invalid/"]],needsTeam:false}
 		]})}]) {
 		assert.equal(loadInPage(data)("Kitchen").needsTeam, true)
+	}
+})
+
+test("problems during a hire get day help before general FAQs", () => {
+	for (const q of ["I'm locked out", "I'm outside with no code", "I can't get into the hall", "The door won’t open",
+		"My code 4321 isn't working", "The alarm won't stop", "No heating", "The microphone is broken",
+		"The toilet is blocked", "We are at the hall now and need help", "What is the emergency number?", "What if something goes wrong on the day?"]) {
+		const result = lookup(q)
+		assert.equal(result.onTheDay, true, q)
+		assert.equal(result.needsTeam, true)
+		assert.match(result.text, /WhatsApp/)
+		assert.match(result.text, /send us a WhatsApp message/)
+		assert.doesNotMatch(result.text, /4321|emergency (number|contact)|call the team|booking email/)
+	}
+	for (const q of ["When will I get access instructions?", "Can we get in early?", "Will there be heating?",
+		"Can we put chairs outside?", "How do I change a booking?", "Can I use the microphone?"]) {
+		assert.ok(!lookup(q).onTheDay, q)
 	}
 })

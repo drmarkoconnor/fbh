@@ -283,11 +283,29 @@
 			"needsTeam": false
 		},
 		{
+			"id": "on-the-day",
+			"category": "Visiting",
+			"faqTitle": "Help on the day",
+			"faqQuestion": "What if I need help on the day of my booking?",
+			"faqAnswer": "For help during your hire, send us a WhatsApp message with your name, booking time and what’s gone wrong. Leave out access codes. This is a messaging service and replies may take time. If anyone is in immediate danger, call 999.",
+			"links": [
+				[
+					"Access and arrival",
+					"/hire/access-and-arrival/"
+				],
+				[
+					"Sound and lighting",
+					"/guides/"
+				]
+			],
+			"needsTeam": true
+		},
+		{
 			"id": "access",
 			"category": "Visiting",
 			"faqTitle": "Arrival instructions",
 			"faqQuestion": "When will I get access instructions?",
-			"faqAnswer": "Arrival instructions are normally emailed around three weeks before your hire. If yours haven’t arrived, contact the bookings team privately with your booking date. Please don’t send access codes in a message.",
+			"faqAnswer": "Arrival instructions are normally emailed around three weeks before your hire. If yours haven’t arrived, contact the bookings team in advance. If you’re at the Hub and can’t get in, use Help on the day to message us on WhatsApp. Please don’t send access codes in a message.",
 			"links": [
 				[
 					"Access and arrival",

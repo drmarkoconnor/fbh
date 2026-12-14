@@ -12,11 +12,12 @@ layout: layouts/base.njk
 		<h2>Bookings &amp; enquiries</h2>
 		<div class="prose">{{ content | safe }}</div>
 		<div class="actions">
-			<a class="button button--primary" href="{{ 'Hello, I have a question about Flax Bourton Hub.' | whatsapp }}" rel="noopener noreferrer" target="_blank"><i class="ico wa-icon"></i> Open WhatsApp</a>
+			<a class="button button--primary" href="{{ site.whatsappUrl }}" rel="noopener noreferrer" target="_blank"><i class="ico wa-icon"></i> Open WhatsApp</a>
 			<a href="mailto:{{ site.email }}">{{ site.email }}</a>
 		</div>
+		<p class="contact-day">Hiring today? <a href="/hire/access-and-arrival/#help-on-the-day" data-day-help>Get help on the day</a> with access, heating or equipment.</p>
 		<div class="qr-block"><img src="/assets/images/hub-whatsapp.png" alt="QR code to message the Hub on WhatsApp" width="124" height="124">
-			<div><strong>WhatsApp · {{ site.whatsappDisplay }}</strong>
+			<div><strong>Message the Hub on WhatsApp</strong>
 			<p>Scan with your phone or open the link above. Messages only, please.</p></div>
 		</div>
 	</div>
@@ -56,12 +57,18 @@ layout: layouts/base.njk
 		<a href="/documents/">All downloads <i class="ico arrow-icon"></i></a>
 	</aside>
 	<article class="prose guide-body">
+		{% if page.url == '/hire/access-and-arrival/' %}
+		<section id="help-on-the-day" class="day-inline" aria-label="Help on the day">
+			<h2>Help on the day</h2>
+			{% include "partials/day-help.njk" %}
+		</section>
+		{% endif %}
 		{{ content | safe }}
 		<div class="note-card">
 			<h2>Questions about your event?</h2>
 			<p>Check the FAQs or send the bookings team a message.</p>
 			<div class="actions"><a class="button button--primary" href="/faqs/">Ask the Hub</a>
-			<a class="text-link" href="{{ ('Hello, I have a question about ' + title + '.') | whatsapp | escape }}" rel="noopener noreferrer" target="_blank"><i class="ico wa-icon"></i> WhatsApp the team</a></div>
+			<a class="text-link" href="{{ site.whatsappUrl }}" data-draft="{{ ('Hello, I have a question about ' + title + '.') | escape }}" rel="noopener noreferrer" target="_blank"><i class="ico wa-icon"></i> WhatsApp the team</a></div>
 		</div>
 	</article>
 </div>

@@ -59,6 +59,8 @@ function answer(question) {
 			return [url.href]
 		return []
 	})
+	// Keep help during a hire in WhatsApp. Do not redirect hirers to email.
+	if (topic.onTheDay) return ['Flax Bourton Hub · Automated reply', topic.text, ...links].join('\n\n')
 	const help = topic.needsTeam
 		? 'Please email the bookings team at ' + team + ' for a personal reply.'
 		: 'Any other questions? ' + team

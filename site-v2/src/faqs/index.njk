@@ -32,7 +32,11 @@ description: Answers about bookings, events, equipment and visiting the Hub. Con
 					<div class="source-links">
 					{% for label, url in item.links %}<a href="{{ url | escape }}">{{ label | escape }}</a>{% endfor %}
 					</div>
-					<a class="text-link" href="{{ item.faqQuestion | whatsapp | escape }}" target="_blank" rel="noopener noreferrer"><i class="ico wa-icon"></i> Ask this on WhatsApp</a>
+					{% if item.id == 'on-the-day' %}
+					<a class="text-link" href="{{ site.whatsappUrl }}" target="_blank" rel="noopener noreferrer"><i class="ico wa-icon"></i> Get help on WhatsApp</a>
+					{% else %}
+					<a class="text-link" href="{{ site.whatsappUrl }}" data-draft="{{ item.faqQuestion | escape }}" target="_blank" rel="noopener noreferrer"><i class="ico wa-icon"></i> Ask this on WhatsApp</a>
+					{% endif %}
 				</div>
 			</details>
 			{% endif %}
@@ -40,7 +44,7 @@ description: Answers about bookings, events, equipment and visiting the Hub. Con
 		</section>
 	{% endfor %}
 	<div class="note-card"><h3>Still have a question?</h3>
-		<p>Each WhatsApp link opens a draft you can edit before sending. Please leave access codes and payment details out of messages.</p>
+		<p>You can copy a question and paste it into the Hub chat. Please leave access codes and payment details out of messages.</p>
 		<div class="actions"><a class="button button--primary" href="{{ site.whatsappUrl }}" target="_blank" rel="noopener noreferrer"><i class="ico wa-icon"></i> WhatsApp the team</a>
 		<a href="mailto:{{ site.email }}">Email bookings</a></div>
 	</div></div>

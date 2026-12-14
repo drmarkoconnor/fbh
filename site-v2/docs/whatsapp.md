@@ -2,22 +2,23 @@
 
 ## What visitors can do now
 
-The site opens the Hub’s WhatsApp chat. A visitor can edit a suggested question before tapping **Send**. The website can answer a question immediately from the Hub’s guides. Answering a message *inside WhatsApp* needs a separate setup. No settings on the Hub phone have been changed.
+Hirers use WhatsApp messages for problems during a hire. The Help on the day link appears in the header and the arrival guide. Nobody is promised an immediate response. For immediate danger, call 999. Booking enquiries in advance still have a separate email route.
 
-WhatsApp’s [click-to-chat format](https://faq.whatsapp.com/5913398998672934/) uses the international number without a plus sign, spaces or the UK leading zero. The Hub QR code encodes [https://wa.me/447825481330](https://wa.me/447825481330).
+Use the public [WhatsApp Business short link](https://faq.whatsapp.com/502291734918768) from **Tools → Short link → Copy link**. Keep the phone number out of the site, the PDF, QR images, examples and link destinations. Never publish a private group invite. A short link does not guarantee that WhatsApp itself will hide the business phone number in a chat.
+
+The `whatsappUrl` setting in `src/_data/site.json` must be a Business short link. The same destination is encoded in the contact QR and both pages of the arrival PDF. Replace all three together if the short link changes.
 
 ```html
-<a href="https://wa.me/447825481330?text=How%20many%20chairs%20are%20there%3F"
-   target="_blank" rel="noopener noreferrer">Ask the Hub on WhatsApp</a>
+<a href="https://wa.me/message/FPPQW4O6NWC5D1" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
 ```
 
-For another question, set the link to `'https://wa.me/447825481330?text=' + encodeURIComponent(question)`. Use public FAQ wording and leave access codes and private details out of links.
+The WhatsApp website discards the optional text query on this Business link. FAQ and quote links open an editable message locally. The visitor chooses **Copy message**, opens WhatsApp and pastes the wording before sending. The Help on the day button opens WhatsApp directly. No messages are submitted automatically.
 
 ## Shortcuts for the bookings team
 
 On the Hub phone, open **WhatsApp Business → Tools → Greeting message**. Choose a small test audience first. The [automatic greeting](https://faq.whatsapp.com/501866148528310/?cms_platform=iphone) normally goes to new conversations and after 14 days of inactivity.
 
-> Hello! Thanks for contacting Flax Bourton Hub. Check dates at https://flaxbourtonhub.org/hire/availability/ or find answers at https://flaxbourtonhub.org/faqs/ . For a hire enquiry, please message us with the date, times, event and approximate numbers.
+> Hello! Thanks for contacting Flax Bourton Hub. If you need help during your hire, message us here with your name, booking time and the problem. Please leave out access codes. Check dates at https://flaxbourtonhub.org/hire/availability/ or find answers at https://flaxbourtonhub.org/faqs/ . For a hire enquiry, please message us with the date, times, event and approximate numbers.
 
 In **Tools → Quick replies → +**, save each message with its shortcut. Type **/** in a chat to choose, edit and send a [quick reply](https://faq.whatsapp.com/1791149784551042/?cms_platform=iphone). The team selects these manually.
 

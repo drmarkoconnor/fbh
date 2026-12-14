@@ -34,7 +34,7 @@ layout: layouts/base.njk
 			<p>Tell us the date, start and finish times, type of event and expected numbers. We’ll check the rate for you.</p>
 		</div>
 		<div class="hire-actions">
-			<a class="button button--primary" href="{{ 'Hello, could I have a hire quote for the Hub?\nEvent type and space — \nDate and times — \nNumber of guests — ' | whatsapp }}" target="_blank" rel="noopener noreferrer"><i class="ico wa-icon" aria-hidden="true"></i> Ask on WhatsApp</a>
+			<a class="button button--primary" href="{{ site.whatsappUrl }}" data-draft="{{ 'Hello, could I have a hire quote for the Hub?\nEvent type and space — \nDate and times — \nNumber of guests — ' | escape }}" target="_blank" rel="noopener noreferrer"><i class="ico wa-icon" aria-hidden="true"></i> Ask on WhatsApp</a>
 			<a class="hire-link" href="mailto:{{ site.email }}?subject=Hub%20hire%20quote&amp;body=Event%3A%20%0ASpace%3A%20%0ADate%3A%20%0AStart%20and%20finish%3A%20%0ANumber%20of%20guests%3A%20">Email for a quote</a>
 		</div>
 	</aside>

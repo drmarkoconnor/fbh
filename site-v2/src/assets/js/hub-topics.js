@@ -31,6 +31,7 @@ function lookupHubTopic(query) {
 		if (!links.length) return fallback
 		return {
 			title: item.faqTitle, text: item.faqAnswer, links,
+			...(item.id === "on-the-day" ? {onTheDay: true} : {}),
 			needsTeam: item.needsTeam !== false
 		}
 	}
@@ -39,6 +40,15 @@ function lookupHubTopic(query) {
 	// Every FAQ prefill works verbatim, including new questions added in the CMS.
 	const exact = data.items.filter(item => normalise(item.faqQuestion) === q || normalise(item.faqTitle) === q)
 	if (exact.length) return exact.length === 1 ? reply(exact[0]) : fallback
+
+	// A problem during a hire takes precedence over advance booking instructions.
+	const blocked = /\b(locked (?:out|in)|(?:cant|cannot|unable to) (?:get (?:in|into|out)|open the door|lock up)|lost (?:the |my )?keys?|outside (?:with )?(?:no|without a) code|no (?:electricity|heating|hot water|water|power|lights)|power cut)\b/
+	const facility = /\b(doors?|keys?|key ?(?:box|safe)|locks?|codes?|alarm|heating|lights?|power|electricity|taps?|water|toilets?|loo|fridge|oven|kitchen|equipment|sound|speakers?|microphone|projector|wi fi|wifi)\b/
+	const fault = /\b(stuck|broken|blocked|leak\w*|flood\w*|failed|faulty|going off|wont (?:stop|open|shut|lock|unlock|turn|start|work|connect)|(?:doesnt|does not|wont) work|(?:not|isnt|stopped|has stopped) working|cant (?:open|close|lock|unlock|connect|use|turn on))\b/
+	const atVenue = /\b(on the day|at the (?:hub|hall) (?:now|today)|here now|during (?:our|my|the) (?:hire|booking|event)|hiring (?:the )?(?:hub|hall) today)\b/
+	if (blocked.test(q) || (facility.test(q) && fault.test(q)) ||
+		(atVenue.test(q) && /\b(help|problem|issue|trouble|contact|whatsapp|wrong|support)\b/.test(q)) ||
+		/\b(urgent help|emergency (?:contact|number|phone)|help (?:now|today)|whatsapp (?:help|number)|problem (?:at|with) the (?:hub|hall))\b/.test(q)) return answer("on-the-day")
 
 	// These requests always need a person. Don’t try to answer one part of a mixed request.
 	if (/\b(passwords?|codes?|passcodes?|keys?|alarm|pin|keybox|locked|access instructions?|arrival instructions?)\b/.test(q))

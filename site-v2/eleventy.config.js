@@ -9,10 +9,10 @@ module.exports = function (eleventyConfig) {
 	}
 	eleventyConfig.addGlobalData('isPreview', ['deploy-preview', 'branch-deploy'].includes(process.env.CONTEXT))
 	eleventyConfig.addFilter('jsonScript', data => JSON.stringify(data).replace(/</g, '\\u003c'))
-	eleventyConfig.addFilter('whatsapp', question => {
-		const url = require('./src/_data/site.json').whatsappUrl
-		return question ? url + '?text=' + encodeURIComponent(question) : url
-	})
+	const { whatsappUrl } = require('./src/_data/site.json')
+	if (!/^https:\/\/wa\.me\/message\/[a-zA-Z0-9_-]+$/.test(whatsappUrl)) {
+		throw new Error('Use the public WhatsApp Business short link without a phone number.')
+	}
 	eleventyConfig.addFilter('searchEntries', pages => pages
 		.filter(p => p.url && p.url !== '/' && p.url !== '/404.html' && p.url !== '/trustee-editing/' && p.data.title)
 		.map(({url, data}) => [data.title, url, [data.summary, data.intro, data.description, data.schedule].filter(Boolean).join(' ')]))

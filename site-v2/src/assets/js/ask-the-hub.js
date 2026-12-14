@@ -34,6 +34,21 @@
 		if (!e.target.closest('.masthead')) toggleMenu(false)
 	})
 
+	const day = $('#day-dialog')
+	if (typeof day.showModal === 'function') {
+		for (const a of document.querySelectorAll('[data-day-help]')) {
+			a.setAttribute('aria-haspopup', 'dialog')
+			a.setAttribute('aria-controls', day.id)
+			a.addEventListener('click', e => {
+				if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return
+				e.preventDefault()
+				toggleMenu(false)
+				if (nav.contains(a)) $('.day-link').focus()
+				day.showModal()
+			})
+		}
+	}
+
 	function openFAQ() {
 		if (!location.hash.startsWith('#faq-')) return
 		const detail = document.getElementById(location.hash.slice(1))
@@ -62,12 +77,21 @@
 			})
 			const links = node('div','','source-links')
 			for (const [label,url] of topic.links) links.append(link(label,url))
-			links.append(link('Email the team','mailto:' + mail + '?subject=Hub%20enquiry&body=' + encodeURIComponent(question)))
-			const ask = link(topic.needsTeam ? 'Ask the team on WhatsApp' : 'Follow up on WhatsApp', whatsapp + '?text=' + encodeURIComponent(question),'text-link')
-			ask.target = '_blank'
-			ask.rel = 'noopener noreferrer'
-			ask.prepend(node('i','','ico wa-icon'))
-			panel.replaceChildren(close,node('h3',topic.title),node('p',topic.text),links,ask)
+			panel.replaceChildren(close,node('h3',topic.title),node('p',topic.text))
+			// A problem at the venue may include a private code. Never copy one to a URL.
+			if (topic.onTheDay) {
+				panel.append(day.querySelector('.day-support a').cloneNode(true),links)
+			} else {
+				const draft = /\b(?:codes?|passwords?|passcodes?|pins?)\b|\d{4,}/i.test(question)
+					? 'Hello, I need help with my Hub booking.' : question
+				links.append(link('Email the team','mailto:' + mail + '?subject=Hub%20enquiry&body=' + encodeURIComponent(draft)))
+				const ask = link(topic.needsTeam ? 'Ask the team on WhatsApp' : 'Follow up on WhatsApp', whatsapp,'text-link')
+				ask.dataset.draft = draft
+				ask.target = '_blank'
+				ask.rel = 'noopener noreferrer'
+				ask.prepend(node('i','','ico wa-icon'))
+				panel.append(links,ask)
+			}
 			panel.hidden = false
 			panel.focus({preventScroll:true})
 			panel.scrollIntoView({block:'nearest'})
@@ -91,6 +115,39 @@
 				showAnswer(answer.faqQuestion)
 			})
 		})
+	}
+
+	// WhatsApp Business short links discard per-question text on redirect.
+	// Keep these editable drafts on the page. The day-help button goes straight to chat.
+	const message = $('#whatsapp-draft')
+	if (typeof message.showModal === 'function') {
+		const field = $('#draft-text')
+		const status = $('#copy-status')
+		document.addEventListener('click', e => {
+			const a = e.target.closest('a[data-draft]')
+			if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return
+			e.preventDefault()
+			field.value = a.dataset.draft
+			status.textContent = ''
+			message.showModal()
+		})
+		field.addEventListener('input', () => { status.textContent = '' })
+		$('[data-copy-draft]').addEventListener('click', async () => {
+			if (!field.value.trim()) {
+				status.textContent = 'Write your message first.'
+				field.focus()
+				return
+			}
+			try {
+				await navigator.clipboard.writeText(field.value)
+				status.textContent = 'Copied. Open WhatsApp and paste your message.'
+			} catch {
+				field.focus()
+				field.select()
+				status.textContent = 'Your message is selected. Choose Copy on your device.'
+			}
+		})
+		message.addEventListener('close', () => { field.value = '' })
 	}
 
 	const booking = $('#booking-leave-dialog')

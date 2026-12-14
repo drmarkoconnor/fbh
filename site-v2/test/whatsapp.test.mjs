@@ -162,8 +162,13 @@ test('every website FAQ prefill returns its published answer, a source and a rou
 		const reply = sent.pop().data.text.body
 		assert.ok(reply.includes(item.faqAnswer),item.id)
 		assert.ok(reply.includes(new URL(item.links[0][1], 'https://flaxbourtonhub.org').href),item.id)
-		assert.ok(reply.includes('bookings@flaxbourtonhub.org'))
-		if (item.needsTeam) assert.ok(reply.includes('personal reply'))
+		if (item.id === 'on-the-day') {
+			assert.match(reply, /send us a WhatsApp message/)
+			assert.doesNotMatch(reply, /Please email the bookings team/)
+		} else {
+			assert.ok(reply.includes('bookings@flaxbourtonhub.org'))
+			if (item.needsTeam) assert.ok(reply.includes('personal reply'))
+		}
 		assert.ok(reply.length <= 4096)
 	}
 })
