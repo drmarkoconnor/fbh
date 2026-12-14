@@ -62,7 +62,7 @@ collections:
         fields:
           - { label: "Title", name: "title", widget: "string" }
           - { label: "Intro", name: "intro", widget: "text" }
-          - { label: "Layout", name: "layout", widget: "hidden", default: "layouts/page.njk" }
+          - { label: "Layout", name: "layout", widget: "hidden", default: "layouts/hire.njk" }
           - { label: "Permalink", name: "permalink", widget: "hidden", default: "/hire/" }
           - { label: "Section label", name: "sectionLabel", widget: "hidden", default: "Hiring the Hub" }
           - { label: "Hero image", name: "pageHeroImage", widget: "hidden", default: "/assets/images/hub-exterior.jpg" }
@@ -131,8 +131,13 @@ collections:
             widget: "list"
             summary: "{{fields.faqQuestion}}"
             fields:
+              - { label: "Topic ID", name: "id", widget: "string", hint: "Keep existing IDs unchanged. Use a unique lower-case name for a new topic.", pattern: ['^[a-z][a-z0-9-]*$', 'Use lower-case letters, numbers and hyphens.'] }
+              - { label: "Category", name: "category", widget: "select", options: ["Booking", "Facilities", "Visiting", "Events"] }
+              - { label: "Short title", name: "faqTitle", widget: "string" }
               - { label: "Question", name: "faqQuestion", widget: "string" }
-              - { label: "Answer", name: "faqAnswer", widget: "markdown" }
+              - { label: "Answer", name: "faqAnswer", widget: "text", hint: "Public plain text, also used for WhatsApp replies. Include only confirmed guidance. Never include private details or codes." }
+              - { label: "Refer to the team", name: "needsTeam", widget: "boolean", default: true, hint: "Keep on for prices, permissions, exceptions and individual bookings." }
+              - { name: "links", widget: "hidden", default: [["Contact the Hub", "/contact/"]] }
       - label: "Documents"
         name: "documents"
         file: "site-v2/src/_data/documents.json"

@@ -1,82 +1,53 @@
 <!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>{% if title %}{{ title }} | {% endif %}{{ site.name }}</title>
-		<meta name="description" content="{{ description or site.description }}" />
-		<script>
-			(() => {
-				const hash = window.location.hash || "";
-				const isIdentityToken = /(invite_token|recovery_token|confirmation_token|email_change_token)=/.test(hash);
-				const isAdminRoute = window.location.pathname.startsWith("/admin/");
-
-				if (isIdentityToken && !isAdminRoute) {
-					window.location.replace(`/admin/${window.location.search}${hash}`);
-				}
-			})();
-		</script>
-		<link rel="icon" href="/assets/images/theHubLogo.svg" type="image/svg+xml" />
-		<link rel="stylesheet" href="/assets/css/main.css" />
-		{{ extraHead | safe }}
-	</head>
-	<body>
-		<a class="skip-link" href="#main-content">Skip to content</a>
-		{% include "partials/header.njk" %}
-		<main id="main-content">{{ content | safe }}</main>
-		{% include "partials/footer.njk" %}
-		<dialog class="booking-dialog" id="booking-leave-dialog" aria-labelledby="booking-leave-title">
-			<div class="booking-dialog__panel">
-				<button class="video-dialog__close" type="button" data-booking-close aria-label="Close booking dialog">Close</button>
-				<p class="eyebrow">Leaving the Hub site</p>
-				<h2 id="booking-leave-title">Continue to HallBookingOnline</h2>
-				<p id="booking-leave-copy">
-					Booking opens on HallBookingOnline in a new tab so you can return here for guidance,
-					documents and contact details after you have finished.
-				</p>
-				<div class="booking-dialog__actions">
-					<button class="button button--secondary" type="button" data-booking-close>Stay on this page</button>
-					<a class="button button--primary" href="#" target="_blank" rel="noopener" data-booking-continue>Open booking site</a>
-				</div>
-			</div>
-		</dialog>
-		{{ extraBodyEnd | safe }}
-		<script>
-			document.addEventListener("DOMContentLoaded", () => {
-				const bookingDialog = document.getElementById("booking-leave-dialog");
-				const continueLink = bookingDialog?.querySelector("[data-booking-continue]");
-				const closeButtons = bookingDialog?.querySelectorAll("[data-booking-close]") || [];
-				const bookingLinks = document.querySelectorAll("[data-external-booking]");
-
-				if (!bookingLinks.length) {
-					return;
-				}
-
-				bookingLinks.forEach((link) => {
-					link.addEventListener("click", (event) => {
-						if (!bookingDialog || typeof bookingDialog.showModal !== "function" || !continueLink) {
-							return;
-						}
-
-						event.preventDefault();
-						continueLink.href = link.href;
-						continueLink.textContent = link.dataset.bookingLabel || "Open booking site";
-						bookingDialog.showModal();
-					});
-				});
-
-				closeButtons.forEach((button) => {
-					button.addEventListener("click", () => {
-						bookingDialog?.close();
-					});
-				});
-
-				bookingDialog?.addEventListener("click", (event) => {
-					if (event.target === bookingDialog) {
-						bookingDialog.close();
-					}
-				});
-			});
-		</script>
-	</body>
+<html lang="en-GB">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>{% if title %}{{ title | escape }} | {% endif %}{{ site.name }}</title>
+	<meta name="description" content="{{ (description or intro or summary or site.description) | escape }}">
+	<meta name="theme-color" content="#fcfaf5">
+	{% if isPreview or page.url == '/trustee-editing/' %}<meta name="robots" content="noindex,nofollow">{% endif %}
+	<link rel="icon" href="/assets/images/theHubLogo.svg" type="image/svg+xml">
+	<link rel="preload" href="/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="/assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="/assets/css/main.css">
+	<link rel="stylesheet" href="/assets/css/hire.css">
+	<link rel="stylesheet" href="/assets/css/community.css">
+	{% if page.url == '/' %}<link rel="stylesheet" href="/assets/css/village.css">{% endif %}
+	{% if not isPreview %}
+	<script>
+		if (/(invite_token|recovery_token|confirmation_token|email_change_token)=/.test(location.hash) && !location.pathname.startsWith('/admin/')) {
+			location.replace('/admin/' + location.search + location.hash)
+		}
+	</script>
+	{% endif %}
+	{{ extraHead | safe }}
+	<script defer src="/assets/js/hub-topics.js"></script>
+	<script defer src="/assets/js/ask-the-hub.js"></script>
+</head>
+<body>
+	<a class="skip-link" href="#main">Skip to content</a>
+	{% include "partials/header.njk" %}
+	<main id="main">{{ content | safe }}</main>
+	{% include "partials/footer.njk" %}
+	<dialog class="hub-dialog" id="site-search" aria-labelledby="search-label">
+		<form method="dialog"><button class="icon-btn" aria-label="Close search"><i class="ico close-icon"></i></button></form>
+		<h2 id="search-label">Search the Hub</h2>
+		<label class="sr-only" for="site-query">Search activities, guides and questions</label>
+		<input class="search-input" type="search" id="site-query" placeholder="Try “Pilates”, “parking” or “hall size”" autofocus autocomplete="off" maxlength="120">
+		<p id="result-count" role="status"></p>
+		<div id="site-results"></div>
+	</dialog>
+	<dialog class="hub-dialog" id="booking-leave-dialog" aria-labelledby="booking-title">
+		<form method="dialog"><button class="icon-btn" aria-label="Close booking window"><i class="ico close-icon"></i></button></form>
+		<p class="eyebrow">Booking the Hub</p>
+		<h2 id="booking-title">Continue to Hall<wbr>Booking<wbr>Online?</h2>
+		<p>Our live booking service opens in a new tab. You can check dates there and send a booking request. The bookings team will confirm your arrangements.</p>
+		<div class="actions"><a href="{{ site.bookingUrl }}" target="_blank" rel="noopener" data-booking-continue class="button button--primary">Continue to booking</a>
+		<button type="button" class="button button--secondary" data-stay>Stay here</button></div>
+	</dialog>
+	<script type="application/json" id="faq-data">{{ faqs | jsonScript | safe }}</script>
+	<script type="application/json" id="site-index">{{ collections.all | searchEntries | jsonScript | safe }}</script>
+	{{ extraBodyEnd | safe }}
+</body>
 </html>

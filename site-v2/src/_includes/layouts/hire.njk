@@ -1,0 +1,59 @@
+---
+layout: layouts/base.njk
+---
+<div class="shell hire-wrap">
+	<header class="hire-heading">
+		<div>
+			<h1>{{ title | escape }}</h1>
+			<p class="lead">{{ intro | escape }}</p>
+		</div>
+		<div class="hire-actions">
+			<a class="button button--primary" href="{{ site.availabilityUrl }}">Check availability</a>
+			<a class="button button--secondary" href="/hire/gallery/">View photos</a>
+		</div>
+	</header>
+
+	<section aria-label="Spaces to hire" class="hire-spaces">
+		{% macro space(room, title, photo, alt, capacity, description) %}
+			<article class="hire-space">
+				<img src="/assets/images/venue-gallery/{{ photo }}" alt="{{ alt }}" decoding="async">
+				<h2>{{ title }}</h2>
+				<p class="hire-capacity">{{ capacity }}</p>
+				<p>{{ description }}</p>
+				<a class="hire-link" href="{{ room.pageUrl }}">Check dates<span class="sr-only"> for the {{ title | lower }}</span></a>
+			</article>
+		{% endmacro %}
+		{{ space(bookingCalendar.rooms[1], "Main hall", "img_6.jpg", "Open hall with a high ceiling and windows on both sides", "Up to 200 people · Around 140 with tables", "Parties, classes and performances. The hall measures about 15.5 × 9 metres and has a stage, sound system and kitchen.") }}
+		{{ space(bookingCalendar.rooms[2], "Meeting room", "img_5.jpg", "Chairs arranged around a table in the meeting room", "Up to 8 people", "A separate room for small groups and committee meetings. Look for Meeting Room 2 on the calendar.") }}
+		{{ space(bookingCalendar.rooms[3], "Football pitch", "img_4.jpg", "Aerial view of the Hub and the adjoining field", "Registered sports teams only", "Book separately for training or matches. Teams must be registered with a recognised sporting association.") }}
+	</section>
+
+	<aside class="hire-quote" aria-labelledby="hire-quote-heading">
+		<div>
+			<h2 id="hire-quote-heading">How much will it cost?</h2>
+			<p>Tell us the date, start and finish times, type of event and expected numbers. We’ll check the rate for you.</p>
+		</div>
+		<div class="hire-actions">
+			<a class="button button--primary" href="{{ 'Hello, could I have a hire quote for the Hub?\nEvent type and space — \nDate and times — \nNumber of guests — ' | whatsapp }}" target="_blank" rel="noopener noreferrer"><i class="ico wa-icon" aria-hidden="true"></i> Ask on WhatsApp</a>
+			<a class="hire-link" href="mailto:{{ site.email }}?subject=Hub%20hire%20quote&amp;body=Event%3A%20%0ASpace%3A%20%0ADate%3A%20%0AStart%20and%20finish%3A%20%0ANumber%20of%20guests%3A%20">Email for a quote</a>
+		</div>
+	</aside>
+
+	<div class="hire-guidance">
+		<div class="prose">{{ content | safe }}</div>
+		<nav class="hire-guides" aria-labelledby="hire-guides-heading">
+			<h2 id="hire-guides-heading">Hire guides</h2>
+			<a href="/hire/layout-and-outdoor-spaces/">Floor plan and outside space</a>
+			<a href="/hire/facilities-and-equipment/">Kitchen, tables and equipment</a>
+			<a href="/guides/">Sound and lighting</a>
+			<a href="/hire/access-and-arrival/">Arrival, keys and locking up</a>
+			<a href="/hire/terms-and-conditions/">Terms and conditions</a>
+			<a href="/documents/">All documents and downloads</a>
+		</nav>
+	</div>
+	<div class="hire-end">
+		<a class="button button--primary" href="{{ site.availabilityUrl }}">Check availability &amp; book</a>
+		<a class="hire-link" href="/faqs/">Frequently asked questions</a>
+		<a class="hire-link" href="mailto:{{ site.email }}?subject=Viewing%20the%20Hub">Arrange a viewing</a>
+	</div>
+</div>

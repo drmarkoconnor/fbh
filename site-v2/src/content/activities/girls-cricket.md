@@ -1,20 +1,15 @@
 ---
 title: Beats Dance
-summary: |-
-  Weekly dance sessions for children of all abilities.
-  Age range from 2.5yrs-18yrs.
-
-  Taught by a friendly & nurturing teacher with over 16yrs of experience.
+summary: Weekly dance classes for children and young people aged 2½ to 18, open to all abilities.
 order: 1
 featured: true
-schedule: Wednesdays 5.15pm-7.15pm
+schedule: Wednesdays, 5.15–7.15pm
 location: Flax Bourton Hub
 contactEmail: beatsdance10@gmail.com
 website: https://www.facebook.com/beatsdance10
 image: /assets/images/uploads/beatsdance.jpeg
 ---
-Dancing has so many benefits.  It builds confidence, boosts muscle memory, promotes creativity, all whilst creating friendships and more.
 
-Children learn in a fun, relaxed and caring environment.  They develop their technique and build their individual style.
+Children learn routines, build confidence and develop their own style in a friendly group. Their teacher has more than 16 years’ experience.
 
-Contact Beats Dance for more information.
+Contact Beats Dance to find the right session for your child’s age and experience.

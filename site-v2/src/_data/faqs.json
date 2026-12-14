@@ -1,110 +1,422 @@
 {
 	"items": [
-	{
-		"faqImg": "/assets/images/yoga_isie.jpg",
-		"faqTitle": "title",
-		"faqContact": "bookings@flaxbourtonhub.org",
-		"faqQuestion": "How do I find out about availability and book?",
-		"faqAnswer": "The easiest and quickest way to view up to date availability is to start with our <a href=\"/hire/availability/\">availability page</a>, which then links you through to the live booking system when you are ready. If you still need help, please email <a href=\"mailto:bookings@flaxbourtonhub.org\">bookings@flaxbourtonhub.org</a>."
-	},
-	{
-		"faqImg": "/assets/images/yoga_isie.jpg",
-		"faqTitle": "title",
-		"faqContact": "bookings@flaxbourtonhub.org",
-		"faqQuestion": "What is the capacity of hall?",
-		"faqAnswer": "Up to 200 people are permitted in the hall, or around 140 when tables and chairs are used. Please note that you are responsible for the safety of your guests for the duration of your hire. You can also read our <a href=\"/guides/\">sound and lighting guide</a>."
-	},
-	{
-		"faqImg": "/assets/images/yoga_isie.jpg",
-		"faqTitle": "title",
-		"faqContact": "bookings@flaxbourtonhub.org",
-		"faqQuestion": "What are the dimensions of the hall?",
-		"faqAnswer": "Please see the <a href=\"/hire/layout-and-outdoor-spaces/\">layout and outdoor spaces guide</a> for a simpler summary, or download the floor plan PDF from that page."
-	},
-	{
-		"faqImg": "/assets/images/yoga_isie.jpg",
-		"faqTitle": "title",
-		"faqContact": "bookings@flaxbourtonhub.org",
-		"faqQuestion": "Can I play music in the hall?",
-		"faqAnswer": "You are very welcome to play music in the hall until 11pm. Please note that you are responsible for the safety of your guests for the duration of your hire. We have a sound system installed in the hall which you are welcome to use. You can read the <a href=\"/guides/\">sound and lighting guide</a> here."
-	},
-	{
-		"faqImg": "/assets/images/yoga_isie.jpg",
-		"faqTitle": "title",
-		"faqContact": "bookings@flaxbourtonhub.org",
-		"faqQuestion": "Do you have speakers/a sound system?",
-		"faqAnswer": "Yes. There is a permanent sound and lighting setup included with your hire charge. It can be linked to via Bluetooth, headphone jack or XLR, and you can also plug in a mixing desk. Read the <a href=\"/guides/\">sound and lighting guide</a> for the basics."
-	},
-
-	{
-		"faqImg": "/assets/images/yoga_isie.jpg",
-		"faqTitle": "title",
-		"faqContact": "bookings@flaxbourtonhub.org",
-		"faqQuestion": "Do you have kitchen facilities?",
-		"faqAnswer": "Yes. You can now see the main kitchen equipment, stock and housekeeping notes in the <a href=\"/hire/facilities-and-equipment/\">hall facilities and equipment guide</a>."
-	},
-	{
-		"faqImg": "/assets/images/yoga_isie.jpg",
-		"faqTitle": "title",
-		"faqContact": "bookings@flaxbourtonhub.org",
-		"faqQuestion": "What kitchen crockery/utensils/glasses are available?",
-		"faqAnswer": "The main crockery, glassware and serving stock are listed in the <a href=\"/hire/facilities-and-equipment/\">hall facilities and equipment guide</a>. If you need stored items, please request them in advance."
-	},
-	{
-		"faqImg": "/assets/images/yoga_isie.jpg",
-		"faqTitle": "title",
-		"faqContact": "bookings@flaxbourtonhub.org",
-		"faqQuestion": "How many tables and chairs are available to use?",
-		"faqAnswer": "There are 14 trestle tables in the main hall store and 45 chairs kept in the hall, with extra chairs and round tables available from storage when requested in advance. See the <a href=\"/hire/facilities-and-equipment/\">hall facilities and equipment guide</a> for more detail."
-	},
-	{
-		"faqImg": "/assets/images/yoga_isie.jpg",
-		"faqTitle": "title",
-		"faqContact": "bookings@flaxbourtonhub.org",
-		"faqQuestion": "Do you have a bar?",
-		"faqAnswer": "We do not have a bar. If you wish to sell alcohol on the premises you will need to apply for a <a href=\"https://www.n-somerset.gov.uk/business/licences-permits/food-alcohol-entertainment-gambling/premises-licence\">temporary events licence</a> from North Somerset Council."
-	},
-	{
-		"faqImg": "/assets/images/yoga_isie.jpg",
-		"faqTitle": "title",
-		"faqContact": "bookings@flaxbourtonhub.org",
-		"faqQuestion": "Can I use the outside space?",
-		"faqAnswer": "Outdoor areas around the Hub are not available for private hire. The parish council does not permit those spaces to be hired for parties or general event use. The football pitch is only available to properly organised teams registered with a recognised sporting association, and only for matches or training. See the <a href=\"/hire/layout-and-outdoor-spaces/\">layout and outdoor spaces guide</a>."
-	},
-	{
-		"faqImg": "/assets/images/yoga_isie.jpg",
-		"faqTitle": "title",
-		"faqContact": "bookings@flaxbourtonhub.org",
-		"faqQuestion": "Can I view the hall? Yes! ",
-		"faqAnswer": "By arrangement - please contact bookings@flaxbourtonhub.org to enquire."
-	},
-	{
-		"faqImg": "/assets/images/yoga_isie.jpg",
-		"faqTitle": "title",
-		"faqContact": "bookings@flaxbourtonhub.org",
-		"faqQuestion": "Can I have a bouncy castle in the hall?",
-		"faqAnswer": "Yes. Please note that you are responsible for the safety of your guests for the duration of your hire."
-	},
-	{
-		"faqImg": "/assets/images/yoga_isie.jpg",
-		"faqTitle": "title",
-		"faqContact": "bookings@flaxbourtonhub.org",
-		"faqQuestion": "Do you have rubbish/recycling facilities?",
-		"faqAnswer": "Unfortunately not. All hirers must remove all rubbish and recycling at the end of their hire.  "
-	},
-	{
-		"faqImg": "/assets/images/yoga_isie.jpg",
-		"faqTitle": "title",
-		"faqContact": "bookings@flaxbourtonhub.org",
-		"faqQuestion": "Is there WIFI?",
-		"faqAnswer": "Yes! The login and password information will be provided on confirmation of your booking. Please note that the hub is in a rural location and the WIFI is not as fast as you may be used to. It is suitable for general browsing and emails but not for streaming or gaming. We are actively seeking funds to upgrade our WIFI. Please check back for updates."
-	},
-	{
-		"faqImg": "/assets/images/yoga_isie.jpg",
-		"faqTitle": "title",
-		"faqContact": "bookings@flaxbourtonhub.org",
-		"faqQuestion": "Do you have a projector/screen to hire?",
-		"faqAnswer": "We do not currently have this facility available but are actively seeking funds to purchase one. Please check back for updates. In the meantime, you are welcome to bring your own equipment and use our sound system to play sound through the hall speakers. Please note that you are responsible for the safety of your guests for the duration of your hire."
-	}
-]
+		{
+			"id": "booking",
+			"category": "Booking",
+			"faqTitle": "Check availability & book",
+			"faqQuestion": "How do I check availability and book?",
+			"faqAnswer": "Choose your space and date on the calendar, then continue to HallBookingOnline to send a request. Allow time to set up and clear away. The team reviews every request, even when the calendar shows a free slot.",
+			"links": [
+				[
+					"Check availability",
+					"/hire/availability/"
+				],
+				[
+					"Hire information",
+					"/hire/"
+				]
+			],
+			"needsTeam": false
+		},
+		{
+			"id": "price",
+			"category": "Booking",
+			"faqTitle": "Hire charges",
+			"faqQuestion": "How much does it cost to hire the Hub?",
+			"faqAnswer": "For a quote, tell the bookings team which space you need, the date, start and finish times, expected numbers and type of event. Ask about any cleaning charge or damage deposit at the same time.",
+			"links": [
+				[
+					"Hire information",
+					"/hire/"
+				],
+				[
+					"Check availability",
+					"/hire/availability/"
+				]
+			],
+			"needsTeam": true
+		},
+		{
+			"id": "confirmation",
+			"category": "Booking",
+			"faqTitle": "Booking confirmation",
+			"faqQuestion": "When is my booking confirmed?",
+			"faqAnswer": "Full payment is required to confirm a booking. A free slot or a request on the calendar doesn’t reserve the hall. Please check your booking status with the team before committing to suppliers.",
+			"links": [
+				[
+					"Hire conditions",
+					"/hire/terms-and-conditions/"
+				],
+				[
+					"Contact the Hub",
+					"/contact/"
+				]
+			],
+			"needsTeam": true
+		},
+		{
+			"id": "change",
+			"category": "Booking",
+			"faqTitle": "Changes and refunds",
+			"faqQuestion": "How do I change or cancel a booking?",
+			"faqAnswer": "Email the bookings team with your booking reference, the date and what you want to change. The team will check the diary and confirm any costs. Refunds are at the trustees’ discretion.",
+			"links": [
+				[
+					"Hire conditions",
+					"/hire/terms-and-conditions/"
+				],
+				[
+					"Contact the Hub",
+					"/contact/"
+				]
+			],
+			"needsTeam": true
+		},
+		{
+			"id": "parties",
+			"category": "Booking",
+			"faqTitle": "Planning a party",
+			"faqQuestion": "How do I book a children’s party?",
+			"faqAnswer": "Check the main hall calendar and include time for setting up and clearing away. Tell the team how many guests you expect and what equipment you plan to bring. Each request is considered individually.",
+			"links": [
+				[
+					"Main hall availability",
+					"/hire/availability/?room=hall"
+				],
+				[
+					"Hire information",
+					"/hire/"
+				]
+			],
+			"needsTeam": false
+		},
+		{
+			"id": "visits",
+			"category": "Booking",
+			"faqTitle": "View the hall",
+			"faqQuestion": "Can I look around before I book?",
+			"faqAnswer": "Viewings are by arrangement. Browse the photos first, then send the bookings team two or three times that would suit you.",
+			"links": [
+				[
+					"Hall gallery",
+					"/hire/gallery/"
+				],
+				[
+					"Contact the Hub",
+					"/contact/"
+				]
+			],
+			"needsTeam": true
+		},
+		{
+			"id": "capacity",
+			"category": "Facilities",
+			"faqTitle": "Hall capacity",
+			"faqQuestion": "How many people can the hall hold?",
+			"faqAnswer": "The main hall takes up to 200 people, or around 140 with tables and chairs. The meeting room takes up to 8. Tell the team your expected numbers and layout so they can check what works for your event.",
+			"links": [
+				[
+					"Hire information",
+					"/hire/"
+				],
+				[
+					"Layout and outdoor spaces",
+					"/hire/layout-and-outdoor-spaces/"
+				]
+			],
+			"needsTeam": false
+		},
+		{
+			"id": "dimensions",
+			"category": "Facilities",
+			"faqTitle": "Hall dimensions",
+			"faqQuestion": "How big is the main hall?",
+			"faqAnswer": "The main hall measures about 15.5 metres by 9 metres. See the floor plan for the layout and dimensions.",
+			"links": [
+				[
+					"Layout and outdoor spaces",
+					"/hire/layout-and-outdoor-spaces/"
+				],
+				[
+					"Floor plan (PDF)",
+					"/assets/docs/hall-floor-plan.pdf"
+				]
+			],
+			"needsTeam": false
+		},
+		{
+			"id": "kitchen",
+			"category": "Facilities",
+			"faqTitle": "Kitchen & equipment",
+			"faqQuestion": "What’s in the kitchen?",
+			"faqAnswer": "The kitchen has two fridges, a microwave, two kettles, a 10-litre hot water urn and an oven with four hobs and a grill. Bring your own tea towels and dishcloths.",
+			"links": [
+				[
+					"Facilities and equipment",
+					"/hire/facilities-and-equipment/"
+				]
+			],
+			"needsTeam": false
+		},
+		{
+			"id": "furniture",
+			"category": "Facilities",
+			"faqTitle": "Tables and chairs",
+			"faqQuestion": "How many tables and chairs are there?",
+			"faqAnswer": "The hall has 45 chairs and 14 trestle tables, including 4 lower tables for children. Request extra chairs or round tables when booking, or email at least a week before your event.",
+			"links": [
+				[
+					"Facilities and equipment",
+					"/hire/facilities-and-equipment/"
+				]
+			],
+			"needsTeam": false
+		},
+		{
+			"id": "crockery",
+			"category": "Facilities",
+			"faqTitle": "Crockery and cutlery",
+			"faqQuestion": "Can I use the plates, glasses and cutlery?",
+			"faqAnswer": "The Hub has crockery, glasses and cutlery. Some items are kept in a locked store. Ask for them on the booking form or email at least a week ahead. The equipment list gives quantities.",
+			"links": [
+				[
+					"Facilities and equipment",
+					"/hire/facilities-and-equipment/"
+				]
+			],
+			"needsTeam": false
+		},
+		{
+			"id": "linen",
+			"category": "Facilities",
+			"faqTitle": "Linen and towels",
+			"faqQuestion": "Are tea towels or tablecloths provided?",
+			"faqAnswer": "Please bring your own tablecloths, dishcloths and tea towels. The Hub doesn’t supply linen.",
+			"links": [
+				[
+					"Facilities and equipment",
+					"/hire/facilities-and-equipment/"
+				]
+			],
+			"needsTeam": false
+		},
+		{
+			"id": "music",
+			"category": "Facilities",
+			"faqTitle": "Music & sound",
+			"faqQuestion": "Can I play music and use the sound system?",
+			"faqAnswer": "Hall hire includes sound and lighting. Connect by Bluetooth or cable. Keep the volume considerate for neighbours and switch music off by 11pm.",
+			"links": [
+				[
+					"Sound and lighting guide",
+					"/guides/"
+				],
+				[
+					"Hire conditions",
+					"/hire/terms-and-conditions/"
+				]
+			],
+			"needsTeam": false
+		},
+		{
+			"id": "wifi",
+			"category": "Facilities",
+			"faqTitle": "Wi-Fi",
+			"faqQuestion": "Is there Wi-Fi?",
+			"faqAnswer": "Wi-Fi is available for browsing and email. The connection can vary, so please don’t rely on it for streaming or gaming. Keep your login details private.",
+			"links": [
+				[
+					"Wi-Fi conditions",
+					"/hire/terms-and-conditions/"
+				]
+			],
+			"needsTeam": false
+		},
+		{
+			"id": "projector",
+			"category": "Facilities",
+			"faqTitle": "Presentations",
+			"faqQuestion": "Can I hire a projector or screen?",
+			"faqAnswer": "The Hub doesn’t offer a projector or screen for hire. If you plan to bring your own, check the arrangements with the bookings team in advance.",
+			"links": [
+				[
+					"Sound and lighting guide",
+					"/guides/"
+				],
+				[
+					"Contact the Hub",
+					"/contact/"
+				]
+			],
+			"needsTeam": true
+		},
+		{
+			"id": "directions",
+			"category": "Visiting",
+			"faqTitle": "Getting here",
+			"faqQuestion": "Where is Flax Bourton Hub?",
+			"faqAnswer": "Find us at Old Weston Road, Flax Bourton, BS48 1UR. Open the map for directions to the hall.",
+			"links": [
+				[
+					"Open Google Maps",
+					"https://www.google.com/maps/search/?api=1&query=51.4218886,-2.6952196"
+				],
+				[
+					"Contact the Hub",
+					"/contact/"
+				]
+			],
+			"needsTeam": false
+		},
+		{
+			"id": "groups",
+			"category": "Visiting",
+			"faqTitle": "Joining a group",
+			"faqQuestion": "How do I join a class or contact an organiser?",
+			"faqAnswer": "Select a group in What’s on for its times and organiser’s contact details. Ask the organiser directly about places, fees and changes to the timetable.",
+			"links": [
+				[
+					"Groups and organisers",
+					"/activities/"
+				]
+			],
+			"needsTeam": false
+		},
+		{
+			"id": "access",
+			"category": "Visiting",
+			"faqTitle": "Arrival instructions",
+			"faqQuestion": "When will I get access instructions?",
+			"faqAnswer": "Arrival instructions are normally emailed around three weeks before your hire. If yours haven’t arrived, contact the bookings team privately with your booking date. Please don’t send access codes in a message.",
+			"links": [
+				[
+					"Access and arrival",
+					"/hire/access-and-arrival/"
+				],
+				[
+					"Contact the Hub",
+					"/contact/"
+				]
+			],
+			"needsTeam": true
+		},
+		{
+			"id": "parking",
+			"category": "Visiting",
+			"faqTitle": "Parking and access",
+			"faqQuestion": "What about parking and accessible facilities?",
+			"faqAnswer": "There’s an accessible toilet in the main building. Hirers are responsible for parking arrangements. Ask the team about drop-off points, step-free access or your guests’ particular needs before you visit.",
+			"links": [
+				[
+					"Layout and outdoor spaces",
+					"/hire/layout-and-outdoor-spaces/"
+				],
+				[
+					"Contact the Hub",
+					"/contact/"
+				]
+			],
+			"needsTeam": true
+		},
+		{
+			"id": "waste",
+			"category": "Visiting",
+			"faqTitle": "Rubbish and recycling",
+			"faqQuestion": "Where do I put rubbish and recycling?",
+			"faqAnswer": "Take all rubbish and recycling away at the end of your hire. The Hub has no waste disposal facilities. Please bring bags and leave time to clear up.",
+			"links": [
+				[
+					"Facilities and equipment",
+					"/hire/facilities-and-equipment/"
+				],
+				[
+					"Hire conditions",
+					"/hire/terms-and-conditions/"
+				]
+			],
+			"needsTeam": false
+		},
+		{
+			"id": "outdoor",
+			"category": "Events",
+			"faqTitle": "Using the space outside",
+			"faqQuestion": "Does my booking include the field or football pitch?",
+			"faqAnswer": "A hall booking doesn’t reserve the wider field or pitch. The field isn’t available for private parties. Registered teams can request the pitch separately for matches or training. Check plans for the area beside the hall with the team.",
+			"links": [
+				[
+					"Layout and outdoor spaces",
+					"/hire/layout-and-outdoor-spaces/"
+				]
+			],
+			"needsTeam": true
+		},
+		{
+			"id": "inflatables",
+			"category": "Events",
+			"faqTitle": "Bouncy castles",
+			"faqQuestion": "Can I bring a bouncy castle or inflatable?",
+			"faqAnswer": "Send the team your event date, the size of the inflatable and where you plan to put it. Check the arrangements before you commit to a supplier.",
+			"links": [
+				[
+					"Layout and outdoor spaces",
+					"/hire/layout-and-outdoor-spaces/"
+				],
+				[
+					"Contact the Hub",
+					"/contact/"
+				]
+			],
+			"needsTeam": true
+		},
+		{
+			"id": "decoration",
+			"category": "Events",
+			"faqTitle": "Decorations",
+			"faqQuestion": "Can I put up decorations?",
+			"faqAnswer": "You need written approval before attaching decorations, signs or fixtures to the building. Tell the team what you want to put up and how you intend to fix it.",
+			"links": [
+				[
+					"Hire conditions",
+					"/hire/terms-and-conditions/"
+				]
+			],
+			"needsTeam": true
+		},
+		{
+			"id": "alcohol",
+			"category": "Events",
+			"faqTitle": "Bar and drinks",
+			"faqQuestion": "Is there a bar or can I sell alcohol?",
+			"faqAnswer": "The Hub has no bar. If you plan to serve or sell alcohol, check with the bookings team first. The hire terms explain what to check with North Somerset Council.",
+			"links": [
+				[
+					"Hire conditions",
+					"/hire/terms-and-conditions/"
+				],
+				[
+					"Contact the Hub",
+					"/contact/"
+				]
+			],
+			"needsTeam": true
+		},
+		{
+			"id": "pets",
+			"category": "Events",
+			"faqTitle": "Dogs and other animals",
+			"faqQuestion": "Can I bring my dog?",
+			"faqAnswer": "Assistance dogs are welcome. For other animals, please check with the bookings team before making plans.",
+			"links": [
+				[
+					"Hire conditions",
+					"/hire/terms-and-conditions/"
+				],
+				[
+					"Contact the Hub",
+					"/contact/"
+				]
+			],
+			"needsTeam": true
+		}
+	]
 }

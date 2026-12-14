@@ -1,6 +1,6 @@
 ---
 title: Bristol Revival Assembly
-summary: Regular faith gatherings and Bible teaching sessions hosted at the Hub.
+summary: Faith gatherings and Bible teaching on Wednesdays and Sundays.
 order: 2
 featured: true
 schedule: Wednesdays at 7.45pm and Sundays at 3pm and 6.30pm
@@ -9,4 +9,5 @@ contactEmail: bristolrevivalassembly@gmail.com
 contactPhone: ""
 image: /assets/images/activity-revival.jpg
 ---
-Bristol Revival Assembly uses the Hub for regular gatherings, and is one of the examples of how the venue supports a broad range of community and faith-based use.
+
+If you’re visiting for the first time, email Bristol Revival Assembly to find out more about the gatherings.

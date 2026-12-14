@@ -11,7 +11,7 @@ intro: What to expect before your booking, how access works on the day, and the 
   <a class="button button--secondary" href="/hire/availability/">Check availability</a>
 </p>
 
-This page translates the current arrival document into a quicker web guide. Keep the PDF for reference if you prefer to print it for the day of your booking.
+Save the guide to your phone or print a copy to take with you on the day.
 
 ## Before your hire
 

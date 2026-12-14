@@ -1,266 +1,81 @@
 ---
 layout: layouts/base.njk
-title: Home
-description: A faster, clearer and more accessible front door for Flax Bourton Hub.
+title: Village hall hire and local activities
+description: Hire a space in Flax Bourton, check available dates, join a group or ask a question about your visit to our North Somerset village hall.
 ---
-<section class="hero">
-	<div class="shell hero-card">
-		<div class="hero-copy">
-			<p class="eyebrow">Flax Bourton, North Somerset</p>
-			<h1>A thriving village hub for activities, hire and community life.</h1>
-			<p class="lead">
-				Find local activities, plan a booking, check practical guidance and keep up
-				with news from the Hub.
-			</p>
-			<div class="hero-actions">
-				<a class="button button--primary" href="{{ site.availabilityUrl }}">Book the Hub</a>
-				<a class="button button--secondary" href="/activities/">See what's on</a>
-				<a class="button button--secondary" href="/documents/">Find documents</a>
-			</div>
-
-			<ul class="stat-list">
-				<li><strong>Bookings</strong><br />Simple access to availability and reservations</li>
-				<li><strong>What's on</strong><br />Regular groups, family sessions and village events</li>
-				<li><strong>Useful guidance</strong><br />Hire details, FAQs and practical documents in one place</li>
-			</ul>
+<section class="shell welcome" aria-labelledby="welcome-title">
+	<div class="welcome-intro">
+		<p class="eyebrow"><i class="ico pin-icon"></i> Flax Bourton &nbsp;·&nbsp; North Somerset</p>
+		<h1 id="welcome-title">Village life<br>starts <em>here.</em></h1>
+		<p class="lead">Book the hall for a celebration, find a group to join or plan your first visit to the Hub.</p>
+		<div class="actions">
+			<a class="button button--primary" href="{{ site.availabilityUrl }}">Check availability &amp; book <i class="ico arrow-icon"></i></a>
+			<a class="text-link" href="/hire/">Explore the spaces <i class="ico arrow-icon"></i></a>
 		</div>
-		<div class="hero-image">
-			<button class="hero-video-inset" type="button" aria-haspopup="dialog" aria-controls="home-video-dialog">
-				<span class="hero-video-frame">
-					<video class="hero-video-preview" autoplay muted loop playsinline preload="metadata">
-						<source src="/assets/video/outside-space-guidance-overlays.mp4" type="video/mp4" />
-					</video>
-				</span>
-				<span class="hero-video-copy">
-					<strong>Outside space guide</strong>
-					<span>Expand video</span>
-				</span>
-			</button>
+	</div>
+	<figure class="hall-view" aria-label="Photos of the Hub">
+		<a href="/hire/gallery/" class="hall-image" aria-label="See the full hall gallery">
+			<img src="/assets/images/hub-exterior.jpg" alt="The Hub and the green seen from the car park" width="1400" height="875" fetchpriority="high">
+		</a>
+		<figcaption>
+			<a href="/hire/gallery/"><i class="ico camera-icon"></i><span id="photo-name" aria-live="polite">Our village hall</span></a>
+			<div class="photo-controls" hidden>
+				<button class="icon-btn" aria-label="Previous photo" data-step="-1"><i class="ico prev-icon"></i></button>
+				<button class="icon-btn" aria-label="Next photo" data-step="1"><i class="ico arrow-icon"></i></button>
+			</div>
+		</figcaption>
+	</figure>
+	<script id="photos" type="application/json">{{ venueGallery.items | jsonScript | safe }}</script>
+</section>
+<section class="help-band" id="ask" aria-labelledby="help-title">
+	<div class="shell help-row">
+		<div class="help-label">
+			<h2 id="help-title">Ask the Hub</h2>
+			<a href="/faqs/">Browse all FAQs <i class="ico arrow-icon"></i></a>
+		</div>
+		<div class="help-search">{% include "partials/question.njk" %}</div>
+		<div class="help-direct">
+			<a href="{{ site.whatsappUrl }}" target="_blank" rel="noopener noreferrer"><i class="ico wa-icon"></i><span>Message us on<strong>WhatsApp <i class="ico external-icon"></i></strong></span></a>
 		</div>
 	</div>
 </section>
 
-<dialog class="video-dialog" id="home-video-dialog" aria-label="Outside space guidance video">
-	<div class="video-dialog__inner">
-		<button class="video-dialog__close" type="button" data-video-close aria-label="Close video">Close</button>
-		<video class="video-dialog__video" controls playsinline preload="metadata">
-			<source src="/assets/video/outside-space-guidance-overlays.mp4" type="video/mp4" />
-		</video>
+<section class="shell section home-groups" aria-labelledby="groups-title">
+	<div class="section-line">
+		<h2 id="groups-title">Find a group</h2>
+		<a href="/activities/" class="text-link">See all activities <i class="ico arrow-icon"></i></a>
 	</div>
-</dialog>
-
-<section class="section">
-	<div class="shell">
-		<div class="section-header">
-			<div class="stack">
-				<p class="eyebrow">Quick routes</p>
-				<h2>Start with the information people need most.</h2>
-			</div>
-		</div>
-		<div class="cta-grid">
-			<article class="cta-card stack">
-				<h3>Book the Hub</h3>
-				<p>Check availability and make a reservation using the Hub's existing booking system.</p>
-				<a class="button button--secondary" href="{{ site.availabilityUrl }}">Check availability</a>
+	<div class="group-strip">
+	{% for group in homeGroups %}
+		{% for activity in collections.featuredActivities %}
+			{% if activity.fileSlug == group.file %}
+			<article>
+				<a href="{{ activity.url }}" class="object-link" tabindex="-1" aria-hidden="true"><img src="/assets/images/groups/{{ group.image }}.webp" alt="" loading="lazy"></a>
+				<div>
+					<h3><a href="{{ activity.url }}">{{ activity.data.title | escape }}</a></h3>
+					<p>{{ group.blurb }}</p>
+					<a class="group-detail" href="{% if group.email and activity.data.contactEmail %}mailto:{{ activity.data.contactEmail | escape }}{% else %}{{ activity.url }}{% endif %}">{% if group.email and not activity.data.contactEmail %}Meet the group{% else %}{{ group.link }}{% endif %} <i class="ico arrow-icon"></i></a>
+				</div>
 			</article>
-			<article class="cta-card stack">
-				<h3>Find an activity</h3>
-				<p>See regular groups, family activities and community uses of the Hub in one place.</p>
-				<a class="button button--secondary" href="/activities/">Browse activities</a>
-			</article>
-			<article class="cta-card stack">
-				<h3>Understand how hire works</h3>
-				<p>Get practical guidance on capacity, facilities, documents and the process before you book.</p>
-				<a class="button button--secondary" href="/hire/">View hire information</a>
-			</article>
-		</div>
+			{% endif %}
+		{% endfor %}
+	{% endfor %}
 	</div>
 </section>
 
-<script>
-	const homeVideoDialog = document.getElementById("home-video-dialog");
-	const homeVideoTrigger = document.querySelector(".hero-video-inset");
-	const homeVideoPreview = document.querySelector(".hero-video-preview");
-	const homeVideoExpanded = homeVideoDialog?.querySelector(".video-dialog__video");
-	const homeVideoClose = homeVideoDialog?.querySelector("[data-video-close]");
-
-	if (homeVideoDialog && homeVideoTrigger && homeVideoExpanded) {
-		homeVideoTrigger.addEventListener("click", () => {
-			if (typeof homeVideoDialog.showModal !== "function") {
-				window.open("/assets/video/outside-space-guidance-overlays.mp4", "_blank", "noopener");
-				return;
-			}
-
-			if (homeVideoPreview) {
-				homeVideoExpanded.currentTime = homeVideoPreview.currentTime || 0;
-			}
-
-			homeVideoDialog.showModal();
-			homeVideoExpanded.play().catch(() => {});
-		});
-
-		homeVideoClose?.addEventListener("click", () => {
-			homeVideoDialog.close();
-		});
-
-		homeVideoDialog.addEventListener("click", (event) => {
-			const bounds = homeVideoDialog.getBoundingClientRect();
-			const isBackdropClick =
-				event.clientX < bounds.left ||
-				event.clientX > bounds.right ||
-				event.clientY < bounds.top ||
-				event.clientY > bounds.bottom;
-
-			if (isBackdropClick) {
-				homeVideoDialog.close();
-			}
-		});
-
-		homeVideoDialog.addEventListener("close", () => {
-			homeVideoExpanded.pause();
-		});
-	}
-</script>
-
-<section class="section">
-	<div class="shell">
-		<div class="section-header">
-			<div class="stack">
-				<p class="eyebrow">Featured activities</p>
-				<h2>A community-led programme, with room to grow.</h2>
-			</div>
-			<a href="/activities/">See all activities</a>
-		</div>
-
-		<div class="card-grid">
-			{% for activity in collections.featuredActivities %}
-				<article class="card">
-					{% if activity.data.image %}
-						<img src="{{ activity.data.image }}" alt="{{ activity.data.title }}" />
-					{% endif %}
-					<h3><a href="{{ activity.url }}">{{ activity.data.title }}</a></h3>
-					<p>{{ activity.data.summary }}</p>
-					<p><strong>When:</strong> {{ activity.data.schedule }}</p>
-					<a class="button button--secondary" href="{{ activity.url }}">View activity</a>
-				</article>
-			{% endfor %}
-		</div>
+<section class="shell home-guides">
+	<a href="/hire/gallery/" aria-label="Browse the hall gallery"><img src="/assets/images/venue-gallery/img_6.jpg" alt="Inside the main hall" loading="lazy"></a>
+	<div>
+		<p class="eyebrow">For hirers</p>
+		<h2>Planning an event?</h2>
+		{% for label, url in [['Rooms, capacity and hire costs','/hire/'],['Floor plan and outdoor spaces','/hire/layout-and-outdoor-spaces/'],['Tables, chairs and kitchen supplies','/hire/facilities-and-equipment/'],['Arrival and key collection','/hire/access-and-arrival/']] %}
+			<a class="guide-row" href="{{ url }}">{{ label }}<i class="ico arrow-icon"></i></a>
+		{% endfor %}
 	</div>
 </section>
-
-<section class="section">
-	<div class="shell">
-		<div class="section-header">
-			<div class="stack">
-				<p class="eyebrow">Ways people use the Hub</p>
-				<h2>Flexible space for everyday village life and special occasions.</h2>
-			</div>
-			<a href="/hire/">Explore hire information</a>
-		</div>
-
-		<div class="card-grid">
-			{% for use in venueUses %}
-				<article class="card">
-					{% if use.image %}
-						<img src="{{ use.image }}" alt="{{ use.title }}" />
-					{% endif %}
-					<h3>{{ use.title }}</h3>
-					<p>{{ use.summary }}</p>
-					<p><strong>Best for:</strong> {{ use.audience }}</p>
-				</article>
-			{% endfor %}
-		</div>
-	</div>
-</section>
-
-<section class="section">
-	<div class="shell">
-		<div class="section-header">
-			<div class="stack">
-				<p class="eyebrow">Latest updates</p>
-				<h2>News, notices and community updates.</h2>
-			</div>
-			<a href="/updates/">All updates</a>
-		</div>
-
-		<div class="summary-grid">
-			{% for post in collections.latestUpdates %}
-				<article class="summary">
-					<p class="meta">{{ post.date | readableDate }}</p>
-					<h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
-					<p>{{ post.data.summary }}</p>
-				</article>
-			{% endfor %}
-		</div>
-	</div>
-</section>
-
-<section class="section">
-	<div class="shell">
-		<div class="section-header">
-			<div class="stack">
-				<p class="eyebrow">Practical information</p>
-				<h2>Important guidance is easier to find.</h2>
-			</div>
-		</div>
-		<div class="summary-grid">
-			<article class="summary">
-				<h3>Documents and guides</h3>
-				<p>Collect reports, policies and hire guidance into one clearer document area.</p>
-				<a href="/documents/">Open document centre</a>
-			</article>
-			<article class="summary">
-				<h3>Trustees and governance</h3>
-				<p>Find out how the Hub is run and who looks after the charity on behalf of the village.</p>
-				<a href="/about/">Meet the trustees</a>
-			</article>
-			<article class="summary">
-				<h3>Questions before you book?</h3>
-				<p>Capacity, facilities, Wi-Fi, music, kitchen use and practical details are all easier to scan.</p>
-				<a href="/faqs/">Read FAQs</a>
-			</article>
-		</div>
-	</div>
-</section>
-
-<section class="section">
-	<div class="shell">
-		<div class="cta-grid">
-			<article class="cta-card stack">
-				<h3>Planning an event?</h3>
-				<p>Read the hire guidance before you book so capacity, facilities and practical arrangements are clear.</p>
-				<a class="button button--secondary" href="/hire/">View hire information</a>
-			</article>
-			<article class="cta-card stack">
-				<h3>Need key documents?</h3>
-				<p>Open the document centre for hire guides, policies, reports and supporting downloads.</p>
-				<a class="button button--secondary" href="/documents/">Open document centre</a>
-			</article>
-		</div>
-	</div>
-</section>
-
-<section class="section">
-	<div class="shell">
-		<div class="section-header">
-			<div class="stack">
-				<p class="eyebrow">FAQ preview</p>
-				<h2>Core questions, answered quickly.</h2>
-			</div>
-			<a href="/faqs/">View all FAQs</a>
-		</div>
-
-		<div class="faq-list">
-			{% for item in faqs.items %}
-				{% if loop.index0 < 4 %}
-					<details class="faq-item">
-						<summary>{{ item.faqQuestion }}</summary>
-						<div class="prose">
-							<p>{{ item.faqAnswer | safe }}</p>
-						</div>
-					</details>
-				{% endif %}
-			{% endfor %}
-		</div>
-	</div>
+<section class="shell section home-updates">
+	<div class="section-line"><h2>Village news</h2><a class="text-link" href="/updates/">All news <i class="ico arrow-icon"></i></a></div>
+	{% for post in collections.latestUpdates %}
+	<a class="guide-row" href="{{ post.url }}"><time datetime="{{ post.date.toISOString() }}">{{ post.date | readableDate }}</time><strong>{{ post.data.title | escape }}</strong><i class="ico arrow-icon"></i></a>
+	{% endfor %}
 </section>

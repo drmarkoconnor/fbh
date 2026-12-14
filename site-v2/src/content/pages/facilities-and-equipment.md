@@ -11,7 +11,7 @@ intro: Kitchen stock, tables, chairs and practical setup information for hirers 
   <a class="button button--secondary" href="/guides/">Sound and lighting guide</a>
 </p>
 
-This guide brings the most useful parts of the facilities list into the site so hirers can scan it more easily before they book.
+If you need extra seating or crockery, [contact the bookings team](/contact/) before your event so they can arrange access to the store.
 
 ## What is available as standard
 

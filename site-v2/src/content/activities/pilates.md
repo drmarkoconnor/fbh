@@ -1,19 +1,18 @@
 ---
 title: Rachael James Pilates
-summary: A welcoming Pilates class focused on strength, flexibility, posture and
-  wellbeing.
+summary: Pilates for improvers and intermediate students, focusing on strength, flexibility and posture.
 order: 7
 featured: true
-schedule: Mondays - 12.00pm to 2.00pm (during term time)
+schedule: Mondays, noon–2pm during term time
 location: Flax Bourton Hub
 contactEmail: rachaeljamespilates@hotmail.co.uk
-contactPhone: 07929 319273
+contactPhone: "07929 319273"
 image: /assets/images/activity-pilates.jpg
 ---
-Pilates improves strength, flexibility & posture, while enhancing mind-body connection & reducing stress.
 
+## Monday classes
 
+- **Noon–12.55pm** for intermediate students
+- **1–1.55pm** for improvers who have progressed beyond beginners’ classes
 
-12.00pm-12.55pm - intermediate class
-
-1.00pm-1.55pm - improver class, beyond beginners
+If you’re unsure which class to choose, ask Rachael before booking.

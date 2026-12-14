@@ -1,20 +1,12 @@
 ---
-title: Welcome to the Flax Bourton Hub
-summary: Find booking information, activities, practical guidance and Hub news
-  in one clearer place.
+title: Welcome to Flax Bourton Hub
+summary: A quick guide to finding local activities, booking the hall and planning your visit.
 date: 2026-06-09
 image: /assets/images/update-community.jpg
 ---
 
-Welcome to the Flax Bourton Hub website. This is where you can find the information people look for most often: how to book, what is on, practical guidance for hirers and news from the Hub.
+New to the village? [See what’s on](/activities/) to find a local group and get in touch with its organiser.
 
-## What you can find here
+If you’re planning a party or meeting, [explore the rooms](/hire/gallery/), [check the diary](/hire/availability/) and read the [hire guide](/hire/) before you make your booking request.
 
-- booking information and links to the live availability system;
-- activities and community sessions taking place at the Hub;
-- practical hire guidance, FAQs and supporting documents;
-- updates and notices that matter to Hub users.
-
-## Planning a visit or booking?
-
-Start with the [Hire Information](/hire/) and [FAQs](/faqs/) pages if you are arranging an event, then use the booking link when you are ready to make a reservation.
+For practical questions, start with the [FAQs](/faqs/). You can also [contact the Hub](/contact/) for help.

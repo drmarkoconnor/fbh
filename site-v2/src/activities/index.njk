@@ -1,47 +1,79 @@
 ---
 layout: layouts/base.njk
-title: What's On
-description: Regular activities and community use at Flax Bourton Hub.
+title: What’s on
+description: Find Pilates, dance, writing, playgroups and more at Flax Bourton Hub. See meeting times and contact the organisers directly.
 ---
-<section class="page-hero page-hero--media">
-	<div class="shell page-hero__grid">
-		<div class="page-hero__inner">
-			<p class="eyebrow">What's on</p>
-			<h1>Activities and community sessions.</h1>
-			<p class="lead">Regular groups, family sessions and special-interest activities taking place at the Hub.</p>
+<section class="shell community-directory" aria-labelledby="activity-title">
+	<header class="community-head">
+		<div>
+			<p class="eyebrow">Groups &amp; classes</p>
+			<h1 id="activity-title">What’s on</h1>
 		</div>
-		<div class="page-hero__media" style="background-image: linear-gradient(rgba(19, 93, 76, 0.14), rgba(19, 93, 76, 0.22)), url('/assets/images/activity-playgroup.jpg');" aria-hidden="true"></div>
-	</div>
-</section>
+		<p class="lead">Choose a group to see session times. For places, prices and term dates, contact the organiser directly.</p>
+	</header>
 
-<section class="shell section listing">
-	{% for activity in collections.activities %}
-		<article class="card listing-card">
-			<div class="two-column">
-				<div class="stack">
-					<h2><a href="{{ activity.url }}">{{ activity.data.title }}</a></h2>
-					<p>{{ activity.data.summary }}</p>
-					<div class="list-meta">
-						{% if activity.data.schedule %}<span><strong>When:</strong> {{ activity.data.schedule }}</span>{% endif %}
-						{% if activity.data.contactEmail %}<span><strong>Email:</strong> {{ activity.data.contactEmail }}</span>{% endif %}
-						{% if activity.data.contactPhone %}<span><strong>Phone:</strong> {{ activity.data.contactPhone }}</span>{% endif %}
-					</div>
+	<form class="community-filter" data-activity-filters role="search" aria-label="Find an activity" hidden>
+		<label class="community-query">Find a group
+			<input name="q" type="search" maxlength="100" placeholder="Try Pilates, writing or football" autocomplete="off" aria-controls="activity-results">
+		</label>
+		<label>Day
+			<select name="day" aria-controls="activity-results"><option value="">Any day</option></select>
+		</label>
+		<div class="community-status">
+			<output aria-live="polite" aria-atomic="true"></output>
+			<button type="reset" hidden>Clear filters</button>
+		</div>
+	</form>
+
+	<ul class="community-rows" id="activity-results">
+		{% for activity in collections.activities %}
+			{% set info = activity.data %}
+			{% set picture = info.image %}
+			{% set illustration = false %}
+			{% for group in homeGroups %}
+				{% if activity.fileSlug == group.file %}
+					{% set illustration = true %}
+					{% set picture = "/assets/images/groups/" + group.image + ".webp" %}
+				{% endif %}
+			{% endfor %}
+			<li class="community-row">
+				{% if picture %}
+					<img class="community-thumb{% if illustration %} community-illustration{% elif activity.fileSlug == 'dj-kool-kids-parties' or activity.fileSlug == 'polly-roberts-pilates' %} community-poster{% endif %}" src="{{ picture | escape }}" alt="" {% if loop.index > 3 %}loading="lazy"{% endif %}>
+				{% endif %}
+				<div class="community-info">
+					<h2><a href="{{ activity.url }}">{{ info.title | escape }}</a></h2>
+					<p>{{ info.summary | trim | escape }}</p>
 				</div>
-				<div class="stack">
-					{% if activity.data.image %}
-						<img src="{{ activity.data.image }}" alt="{{ activity.data.title }}" />
+				<p class="community-schedule">{{ (info.schedule or "Contact the organiser for dates") | escape }}</p>
+				<div class="community-actions">
+					<a class="community-more" href="{{ activity.url }}" aria-label="View details for {{ info.title | escape }}">View details</a>
+					{% if info.contactEmail %}
+						<a href="mailto:{{ info.contactEmail | trim | escape }}" aria-label="Email {{ info.title | escape }}">{{ "Email the Hub" if info.contactEmail == site.email else "Email organiser" }}</a>
+					{% elif info.website %}
+						{% set web = info.website | trim %}
+						<a href="{% if not web.startsWith('https://') and not web.startsWith('http://') %}https://{% endif %}{{ web | escape }}">Visit website</a>
+					{% elif info.contactPhone %}
+						<a href="tel:{{ info.contactPhone | replace(' ', '') | escape }}">Call organiser</a>
+					{% else %}
+						<a href="mailto:{{ site.email }}">Email the Hub</a>
 					{% endif %}
-					<a class="button button--secondary" href="{{ activity.url }}">View details</a>
 				</div>
-			</div>
-		</article>
-	{% endfor %}
-</section>
-
-<section class="shell section">
-	<div class="note-card stack">
-		<h2>Would your group like to use the Hub?</h2>
-		<p>If you are interested in running a regular activity, get in touch and the trustees can advise on availability and suitability.</p>
-		<p><a class="button button--secondary" href="mailto:{{ site.email }}">Email the Hub</a></p>
+			</li>
+		{% endfor %}
+	</ul>
+	<div class="community-empty" data-empty-activities hidden>
+		<h2>No matching activities</h2>
+		<p>Try a different day or a shorter search, or <a href="/activities/">show all activities</a>.</p>
 	</div>
 </section>
+<aside class="shell community-next">
+	<div>
+		<h2>Looking to start a group?</h2>
+		<p>Check the diary, then tell us which days and times you have in mind.</p>
+	</div>
+	<div class="community-buttons">
+		<a class="button button--primary" href="{{ site.availabilityUrl }}">Check availability</a>
+		<a class="button button--secondary" href="mailto:{{ site.email }}?subject=Regular%20group%20hire">Ask about regular hire</a>
+	</div>
+</aside>
+<script defer src="/assets/js/community.js"></script>

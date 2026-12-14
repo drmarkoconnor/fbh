@@ -1,0 +1,256 @@
+/* The three hire pages share an introduction, a compact actions row and related links. */
+.hire-wrap {
+	--hire-spacing: clamp(1.6rem, 4.2vw, 4.25rem);
+	--hire-gap: clamp(1rem, 2.3vw, 2.2rem);
+	padding-block: var(--hire-spacing);
+}
+.hire-heading,
+.hire-quote,
+.hire-book,
+.hire-diary-guide,
+.hire-tools {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--hire-gap);
+}
+.hire-heading { margin-bottom: var(--hire-gap); }
+.hire-heading h1 { margin: 0; max-width: none; }
+.hire-heading .lead { margin: .62em 0 0; max-width: 51ch; text-wrap: pretty; }
+a.hire-back, .hire-space a.hire-link {
+	display: inline-flex;
+	align-items: center;
+	gap: .45em;
+	color: var(--accent);
+	font-weight: 700;
+	text-decoration: none;
+}
+a.hire-back { margin-bottom: .8rem; }
+a.hire-back:hover, .hire-space a.hire-link:hover { text-decoration: underline; }
+.hire-back::before, .hire-space .hire-link::after {
+	content: '';
+	display: block;
+	height: 1.15em;
+	width: 1.15em;
+	flex-shrink: 0;
+	background: currentColor;
+	-webkit-mask: url('/assets/icons/arrow-right.svg') center / contain no-repeat;
+	mask: url('/assets/icons/arrow-right.svg') center / contain no-repeat;
+}
+.hire-back::before { transform: rotate(180deg); }
+.hire-actions,
+.hire-end {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: .85rem 1rem;
+}
+.hire-actions,
+.hire-heading > .button,
+.hire-book > .button { flex: none; }
+.hire-end { gap: 1.1rem 2rem; margin-top: var(--hire-spacing); }
+.hire-link {
+	display: inline-block;
+	color: var(--brand);
+	font-weight: 700;
+	text-underline-offset: .26em;
+}
+.hire-link:hover, .hire-guides a:hover { color: var(--accent); }
+.hire-spaces {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: var(--hire-gap);
+}
+.hire-space {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+}
+@supports (grid-template-rows: subgrid) {
+	@media (width > 47rem) {
+		.hire-space {
+			display: grid;
+			grid-row: span 5;
+			grid-template-rows: subgrid;
+			row-gap: 0;
+			justify-items: start;
+		}
+	}
+}
+.hire-space img, .hire-photo img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+	border-radius: .75rem;
+}
+.hire-space:nth-child(2) img { object-position: 50% 59%; }
+.hire-space h2 {
+	font-size: clamp(1.65rem, 2.55vw, 2.55rem);
+	margin: .55em 0 .24em;
+}
+.hire-space p {
+	margin: 0 0 1.1rem;
+	max-width: 44ch;
+	text-wrap: pretty;
+}
+.hire-space .hire-capacity { color: var(--accent); font-weight: 650; margin-bottom: .55rem; }
+.hire-space .hire-link { margin-top: auto; padding-block: .25em; }
+.hire-quote, .hire-book {
+	padding: var(--hire-gap);
+	margin-top: var(--hire-spacing);
+	border-radius: .85rem;
+	background: #e6f0e8;
+}
+.hire-quote h2, .hire-book h2, .hire-guidance h2 {
+	margin: 0;
+	font-size: clamp(1.7rem, 2.6vw, 2.45rem);
+}
+.hire-quote p, .hire-book p { margin: .5em 0 0; max-width: 61ch; }
+.hire-quote .hire-actions { column-gap: 1.4rem; }
+.hire-guidance {
+	margin-top: var(--hire-spacing);
+	display: grid;
+	grid-template-columns: 3fr 2fr;
+	gap: var(--hire-spacing);
+}
+.hire-guidance .prose { margin: 0; }
+.hire-guidance .prose li + li { margin-top: .9em; }
+.hire-guidance .prose > :last-child { margin-bottom: 0; }
+.hire-guides h2 { margin-bottom: .52em; }
+.hire-guides a {
+	display: block;
+	padding: .78rem 0;
+	border-block-start: 1px solid var(--line);
+	font-weight: 600;
+	text-decoration: none;
+}
+.hire-guides a:last-child { border-block-end: 1px solid var(--line); }
+.hire-guides a:hover { text-decoration: underline; }
+
+/* The provider's iframe is cross-origin. Keep separate booking links visible
+   both before and after the diary in case the embed is unavailable. */
+.hire-filters:not([hidden]) {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .3rem 1.8rem;
+	border-bottom: 1px solid var(--line);
+}
+.hire-filters a {
+	padding: .8em .12em;
+	color: var(--muted);
+	border-bottom: 3px solid transparent;
+	font-weight: 650;
+	text-decoration: none;
+}
+.hire-filters a:hover { color: var(--ink, #122a21); border-color: var(--line); }
+.hire-filters a[aria-current] { color: var(--brand); border-color: currentColor; }
+.hire-diary-guide { gap: .65em 1.5em; flex-wrap: wrap; margin-block: .9em; }
+.hire-diary-guide p, .hire-provider { color: var(--muted); font-size: .95rem; margin: 0; }
+.hire-diary-guide a { font-weight: 650; }
+.hire-calendar:not([hidden]) {
+	display: block;
+	width: 100%;
+	height: clamp(36rem, 82vh, 68rem);
+	border: 1px solid var(--line);
+	border-radius: .7rem;
+	background: white;
+}
+.hire-provider { margin-top: .8em; }
+.hire-book { margin-top: var(--hire-gap); }
+
+/* Venue photographs and keyboard-accessible full-size view. */
+.hire-gallery {
+	display: grid;
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+	gap: calc(1.25 * var(--hire-gap)) var(--hire-gap);
+}
+.hire-photo { margin: 0; grid-column: span 2; }
+.hire-photo:nth-child(-n + 2) { grid-column: span 3; }
+.hire-photo:nth-child(-n + 2) img { aspect-ratio: 16 / 10; }
+.hire-photo > a {
+	display: block;
+	border-radius: .75rem;
+	overflow: hidden;
+	cursor: zoom-in;
+}
+.hire-photo img { transition: transform .3s ease; }
+.hire-photo > a:hover img { transform: scale(1.025); }
+.hire-photo figcaption { margin-top: .85rem; }
+.hire-photo h2 {
+	margin: 0 0 .25em;
+	font-family: var(--sans);
+	font-size: clamp(1.12rem, 1.55vw, 1.42rem);
+	font-weight: 700;
+	letter-spacing: -.018em;
+}
+.hire-photo figcaption a { font-size: .96rem; }
+body:has(.hire-lightbox[open]) { overflow: hidden; }
+.hire-lightbox {
+	width: min(94vw, 70rem);
+	max-width: 96vw;
+	max-height: 94dvh;
+	padding: 0;
+	background: var(--paper, #fcfaf5);
+	color: var(--ink, #122a21);
+	border: none;
+	border-radius: .85rem;
+	overscroll-behavior: contain;
+}
+.hire-lightbox::backdrop { background: rgba(4, 22, 18, .84); }
+.hire-tools { padding: .65rem 1rem; gap: .6rem; }
+.hire-tools-nav { display: flex; gap: .35rem; }
+.hire-tools button {
+	padding: .45em .92em;
+	border: 1px solid var(--line);
+	border-radius: 99rem;
+	font: inherit;
+	font-weight: 650;
+	color: inherit;
+	background: transparent;
+	cursor: pointer;
+}
+.hire-tools form button, .hire-tools button:hover { color: white; background: var(--brand); }
+.hire-tools span { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.hire-full-photo {
+	display: block;
+	width: 100%;
+	height: clamp(12rem, 94dvh - 16rem, 56rem);
+	object-fit: contain;
+	background: #10241d;
+}
+.hire-photo-copy { padding: 1.15rem 1.35rem; }
+.hire-photo-copy h2 { margin: 0; font-size: clamp(1.42rem, 2.5vw, 2rem); }
+.hire-photo-copy p { margin: .4rem 0; }
+.hire-photo-copy a { font-weight: 600; }
+
+@media (max-width: 62rem) {
+	.hire-heading, .hire-quote, .hire-book { align-items: flex-start; flex-direction: column; }
+	.hire-heading .lead { max-width: 62ch; }
+	.hire-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.hire-photo, .hire-photo:nth-child(-n + 2) { grid-column: auto; }
+	.hire-spaces { gap: 1.2rem; }
+	.hire-space h2 { font-size: 1.55rem; }
+}
+@media (max-width: 47rem) {
+	.hire-spaces, .hire-guidance { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+	.hire-space h2 { font-size: 1.95rem; }
+	.hire-space p { max-width: 55ch; }
+	.hire-space img { aspect-ratio: 16 / 9; }
+	.hire-end { align-items: flex-start; flex-direction: column; }
+	.hire-filters:not([hidden]) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .35rem; border-bottom: 0; }
+	.hire-filters a { padding: .7em .3em; font-size: clamp(.86rem, 3.6vw, 1rem); text-align: center; border: 1px solid var(--line); border-radius: .5rem; }
+	.hire-filters a[aria-current] { background: var(--brand); color: white; }
+}
+@media (max-width: 36rem) {
+	.hire-gallery { grid-template-columns: minmax(0, 1fr); gap: 1.85rem; }
+	.hire-tools { padding: .65rem .5rem; gap: .35em; font-size: .88rem; }
+	.hire-tools button { padding: .68em .65em; }
+	.hire-photo-copy { padding: .9rem; font-size: .95rem; }
+	.hire-full-photo { height: clamp(12rem, 56dvh, 78vw); }
+	.hire-heading .hire-actions { gap: .6rem; width: 100%; }
+	.hire-heading .hire-actions .button { flex-grow: 1; padding-inline: .75em; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.hire-photo > a:hover img { transform: none; }
+}

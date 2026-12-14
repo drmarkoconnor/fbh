@@ -3,7 +3,7 @@ layout: layouts/page.njk
 title: Terms and conditions of hire
 permalink: /hire/terms-and-conditions/
 sectionLabel: Hire guide
-intro: A quicker web summary of the main hire conditions, with the full agreement still available to download.
+intro: Your responsibilities before, during and after your event.
 ---
 
 <p>
@@ -11,7 +11,7 @@ intro: A quicker web summary of the main hire conditions, with the full agreemen
   <a class="button button--secondary" href="/hire/availability/">Check availability</a>
 </p>
 
-This summary is designed to make the agreement easier to scan online. The PDF remains the source document and should be read in full before you confirm a booking.
+This page summarises the main conditions. Please read the full hire agreement in the PDF before confirming a booking.
 
 ## Your responsibilities as the hirer
 

@@ -2,7 +2,7 @@
 	"items": [
 		{
 			"title": "Access and arrival guide",
-			"description": "Key collection, alarm, heating, advance storage access and the departure checklist for the day of your booking.",
+			"description": "Collecting keys, arranging access to storage, using the heating and checking the hall before you leave.",
 			"url": "/hire/access-and-arrival/",
 			"type": "Hire guide",
 			"ctaLabel": "Read guide",
@@ -11,7 +11,7 @@
 		},
 		{
 			"title": "Hall facilities and equipment",
-			"description": "Kitchen stock, serving items, tables, chairs, stage setup and the practical housekeeping notes hirers need most often.",
+			"description": "See what’s in the kitchen and how many chairs, tables and place settings are available.",
 			"url": "/hire/facilities-and-equipment/",
 			"type": "Hire guide",
 			"ctaLabel": "Read guide",
@@ -20,7 +20,7 @@
 		},
 		{
 			"title": "Layout and outdoor spaces",
-			"description": "A simpler layout overview, downloadable floor plan and the updated policy that outdoor spaces are not available for private hire.",
+			"description": "Find the hall, meeting room and kitchen on the floor plan. Check which outdoor areas need separate permission.",
 			"url": "/hire/layout-and-outdoor-spaces/",
 			"type": "Hire guide",
 			"ctaLabel": "Read guide",
@@ -29,7 +29,7 @@
 		},
 		{
 			"title": "Terms and conditions of hire",
-			"description": "A web summary of the hire agreement, with the full February 2024 terms and conditions available as a renamed PDF.",
+			"description": "Read the main conditions online or download the full February 2024 hire agreement.",
 			"url": "/hire/terms-and-conditions/",
 			"type": "Hire guide",
 			"ctaLabel": "Read summary",
@@ -37,8 +37,8 @@
 			"downloadLabel": "Download PDF"
 		},
 		{
-			"title": "Outdoor-space source plan",
-			"description": "The original colour-coded outdoor-space PDF retained for reference, alongside the clearer web guidance page.",
+			"title": "Outdoor space plan",
+			"description": "See where the hall grounds end and the playing field begins. Check the layout guide before planning an outdoor activity.",
 			"url": "/assets/docs/outside-space-guidance.pdf",
 			"type": "PDF",
 			"ctaLabel": "Download PDF"

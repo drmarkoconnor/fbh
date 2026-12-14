@@ -1,0 +1,21 @@
+[
+	{
+		"file": "flax-tots",
+		"image": "toys",
+		"blurb": "Babies, toddlers and their grown‑ups",
+		"link": "Meet the group"
+	},
+	{
+		"file": "ballet-bums",
+		"image": "pilates",
+		"blurb": "Mixed-ability Pilates",
+		"link": "Contact the organiser",
+		"email": true
+	},
+	{
+		"file": "girls-cricket",
+		"image": "dance",
+		"blurb": "Dance for children and young people",
+		"link": "Explore the sessions"
+	}
+]
