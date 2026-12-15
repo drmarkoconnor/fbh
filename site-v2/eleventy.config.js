@@ -47,14 +47,14 @@ module.exports = function (eleventyConfig) {
 	eleventyConfig.addCollection('activities', (collectionApi) => {
 		return collectionApi
 			.getFilteredByTag('activity')
-			.sort((a, b) => (a.data.order || 999) - (b.data.order || 999))
+			.sort((a, b) => (a.data.order ?? 999) - (b.data.order ?? 999))
 	})
 
 	eleventyConfig.addCollection('featuredActivities', (collectionApi) => {
 		return collectionApi
 			.getFilteredByTag('activity')
 			.filter((item) => item.data.featured)
-			.sort((a, b) => (a.data.order || 999) - (b.data.order || 999))
+			.sort((a, b) => (a.data.order ?? 999) - (b.data.order ?? 999))
 	})
 
 	eleventyConfig.addCollection('updates', (collectionApi) => {

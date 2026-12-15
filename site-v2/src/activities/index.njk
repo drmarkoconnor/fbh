@@ -28,14 +28,8 @@ description: Find Pilates, dance, writing, playgroups and more at Flax Bourton H
 	<ul class="community-rows" id="activity-results">
 		{% for activity in collections.activities %}
 			{% set info = activity.data %}
-			{% set picture = info.image %}
-			{% set illustration = false %}
-			{% for group in homeGroups %}
-				{% if activity.fileSlug == group.file %}
-					{% set illustration = true %}
-					{% set picture = "/assets/images/groups/" + group.image + ".webp" %}
-				{% endif %}
-			{% endfor %}
+			{% set picture = info.thumbnail or info.image %}
+			{% set illustration = info.thumbnail %}
 			<li class="community-row">
 				{% if picture %}
 					<img class="community-thumb{% if illustration %} community-illustration{% elif activity.fileSlug == 'dj-kool-kids-parties' or activity.fileSlug == 'polly-roberts-pilates' %} community-poster{% endif %}" src="{{ picture | escape }}" alt="" {% if loop.index > 3 %}loading="lazy"{% endif %}>

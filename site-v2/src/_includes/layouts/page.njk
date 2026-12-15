@@ -37,6 +37,7 @@ layout: layouts/base.njk
 		<h2>Meet the team</h2>
 		<div class="trustee-grid">{% for person in trustees.items %}
 			<article>
+				{% if person.image %}<img class="trustee-photo" src="{{ person.image | escape }}" width="88" height="88" loading="lazy" alt="">{% endif %}
 				<h3>{{ person.name | escape }}</h3>
 				<p class="role">{{ person.role | escape }}</p>
 				<p>{{ person.bio | trim | escape }}{% if not person.bio.endsWith('.') %}.{% endif %}</p>

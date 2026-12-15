@@ -33,7 +33,9 @@ collections:
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Summary", name: "summary", widget: "text" }
       - { label: "Display order", name: "order", widget: "number", value_type: "int", default: 10 }
-      - { label: "Featured on home", name: "featured", widget: "boolean", default: false }
+      - { label: "Featured on home", name: "featured", widget: "boolean", default: false, hint: "Show this group on the homepage. Lower display orders come first." }
+      - { label: "Short homepage description", name: "homeSummary", widget: "string", required: false, hint: "Leave blank to use the activity summary." }
+      - { label: "Listing thumbnail", name: "thumbnail", widget: "image", required: false, hint: "Optional smaller image for the homepage and What’s on. Leave blank to use the activity image." }
       - { label: "Schedule", name: "schedule", widget: "string", required: false }
       - { label: "Location", name: "location", widget: "string", required: false }
       - { label: "Contact email", name: "contactEmail", widget: "string", required: false }
@@ -45,6 +47,22 @@ collections:
   - name: "pages"
     label: "Key pages"
     files:
+      - label: "Homepage"
+        name: "homepage"
+        file: "site-v2/src/_data/homepage.json"
+        fields:
+          - {"label": "Heading • first line", "name": "heading", "widget": "string"}
+          - {"label": "Second line", "name": "secondLine", "widget": "string", "required": false}
+          - {"label": "Emphasised ending", "name": "emphasis", "widget": "string", "required": false}
+          - {"label": "Introduction", "name": "intro", "widget": "text"}
+          - {"label": "Main photograph", "name": "photo", "widget": "image"}
+          - {"label": "Describe the photograph for screen readers", "name": "alt", "widget": "string"}
+          - {"label": "Short photo caption", "name": "caption", "widget": "string"}
+          - {"label": "Booking button", "name": "bookingLabel", "widget": "string"}
+          - {"label": "Spaces link", "name": "spacesLabel", "widget": "string"}
+          - {"label": "Featured groups heading", "name": "groupsTitle", "widget": "string", "hint": "Choose groups under Activities using Featured on home."}
+          - {"label": "Hirer guides heading", "name": "guidesTitle", "widget": "string"}
+          - {"label": "News heading", "name": "newsTitle", "widget": "string"}
       - label: "About / trustees"
         name: "about"
         file: "site-v2/src/content/pages/about.md"
@@ -54,6 +72,7 @@ collections:
           - { label: "Layout", name: "layout", widget: "hidden", default: "layouts/page.njk" }
           - { label: "Permalink", name: "permalink", widget: "hidden", default: "/about/" }
           - { label: "Section label", name: "sectionLabel", widget: "hidden", default: "About" }
+          - { name: "showTrustees", widget: "hidden", default: true }
           - { label: "Hero image", name: "pageHeroImage", widget: "hidden", default: "/assets/images/uploads/us-30.jpg" }
           - { label: "Body", name: "body", widget: "markdown" }
       - label: "Hire information"

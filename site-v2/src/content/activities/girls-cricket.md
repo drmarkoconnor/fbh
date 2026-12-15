@@ -3,6 +3,8 @@ title: Beats Dance
 summary: Weekly dance classes for children and young people aged 2½ to 18, open to all abilities.
 order: 1
 featured: true
+homeSummary: Dance for children and young people
+thumbnail: /assets/images/groups/dance.webp
 schedule: Wednesdays, 5.15–7.15pm
 location: Flax Bourton Hub
 contactEmail: beatsdance10@gmail.com
