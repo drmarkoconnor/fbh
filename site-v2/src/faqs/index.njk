@@ -1,28 +1,51 @@
 ---
 layout: layouts/base.njk
-title: FAQs
-description: Frequently asked questions about hiring and using Flax Bourton Hub.
+title: FAQs and help
+description: Answers about bookings, events, equipment and visiting the Hub. Contact the bookings team with your specific question.
 ---
-<section class="page-hero page-hero--media">
-	<div class="shell page-hero__grid">
-		<div class="page-hero__inner">
-			<p class="eyebrow">Frequently asked questions</p>
-			<h1>Helpful answers before you get in touch.</h1>
-			<p class="lead">Practical answers to common questions about booking, facilities and using the Hub.</p>
-		</div>
-		<div class="page-hero__media" style="background-image: linear-gradient(rgba(19, 93, 76, 0.14), rgba(19, 93, 76, 0.22)), url('/assets/images/activity-meetings.jpg');" aria-hidden="true"></div>
+<header class="shell page-intro faq-intro">
+	<div>
+		<p class="eyebrow">Questions &amp; answers</p>
+		<h1>Ask the Hub</h1>
+		<p class="lead">Type a question for an instant answer from our guides. If you need a decision about your booking, ask the team.</p>
 	</div>
-</section>
-
-<section class="shell section">
-	<div class="faq-list">
-		{% for item in faqs.items %}
-			<details class="faq-item">
-				<summary>{{ item.faqQuestion }}</summary>
-				<div class="prose">
-					<p>{{ item.faqAnswer | safe }}</p>
+	<div class="faq-ask">{% include "partials/question.njk" %}</div>
+</header>
+<div class="shell guide-grid">
+	<aside class="side-nav">
+		<h2>Jump to a topic</h2>
+		{% for category in ['Booking', 'Facilities', 'Visiting', 'Events'] %}
+			<a href="#topic-{{ category | lower }}">{{ category }} <i class="ico arrow-icon"></i></a>
+		{% endfor %}
+		<a href="/documents/">Guides &amp; downloads <i class="ico arrow-icon"></i></a>
+	</aside>
+	<div>
+	{% for category in ['Booking', 'Facilities', 'Visiting', 'Events'] %}
+		<section class="faq-category" id="topic-{{ category | lower }}">
+			<h2>{{ category }}</h2>
+			{% for item in faqs.items %}
+			{% if item.category == category %}
+			<details class="faq" id="faq-{{ item.id | escape }}">
+				<summary>{{ item.faqQuestion | escape }}<i class="ico plus-icon"></i></summary>
+				<div class="faq-body">
+					<p>{{ item.faqAnswer | escape }}</p>
+					<div class="source-links">
+					{% for label, url in item.links %}<a href="{{ url | escape }}">{{ label | escape }}</a>{% endfor %}
+					</div>
+					{% if item.id == 'on-the-day' %}
+					<a class="text-link" href="{{ site.whatsappUrl }}" target="_blank" rel="noopener noreferrer"><i class="ico wa-icon"></i> Get help on WhatsApp</a>
+					{% else %}
+					<a class="text-link" href="{{ site.whatsappUrl }}" data-draft="{{ item.faqQuestion | escape }}" target="_blank" rel="noopener noreferrer"><i class="ico wa-icon"></i> Ask this on WhatsApp</a>
+					{% endif %}
 				</div>
 			</details>
-		{% endfor %}
-	</div>
-</section>
+			{% endif %}
+			{% endfor %}
+		</section>
+	{% endfor %}
+	<div class="note-card"><h3>Still have a question?</h3>
+		<p>You can copy a question and paste it into the Hub chat. Please leave access codes and payment details out of messages.</p>
+		<div class="actions"><a class="button button--primary" href="{{ site.whatsappUrl }}" target="_blank" rel="noopener noreferrer"><i class="ico wa-icon"></i> WhatsApp the team</a>
+		<a href="mailto:{{ site.email }}">Email bookings</a></div>
+	</div></div>
+</div>

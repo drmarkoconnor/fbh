@@ -1,40 +1,40 @@
 ---
 layout: layouts/base.njk
 ---
-<section class="page-hero">
-	<div class="shell page-hero__inner">
-		<p class="eyebrow">Activity</p>
-		<h1>{{ title }}</h1>
-		<p class="lead">{{ summary }}</p>
-	</div>
-</section>
-
-<article class="shell section two-column">
-	<div class="stack">
-		{% if image %}
-			<img class="feature-image" src="{{ image }}" alt="{{ title }}" />
-		{% endif %}
-		<div class="prose">
-			{{ content | safe }}
+<article class="shell community-detail">
+	<a href="/activities/" class="community-back">All activities</a>
+	<div class="community-profile">
+		<div>
+			<h1>{{ title | escape }}</h1>
+			<p class="lead">{{ summary | trim | escape }}</p>
+			<dl class="community-times">
+				<dt>When</dt><dd>{{ (schedule or "Contact the organiser for dates") | escape }}</dd>
+				{% if location %}
+					<dt>Where</dt><dd>{{ location | escape }}{% if location == site.name %} · <a href="{{ bookingCalendar.mapsUrl }}">Directions</a>{% endif %}</dd>
+				{% endif %}
+			</dl>
+			<div class="community-buttons">
+				{% if contactEmail %}
+					<a class="button button--primary" href="mailto:{{ contactEmail | trim | escape }}">{{ "Email the Hub" if contactEmail == site.email else "Email the organiser" }}</a>
+				{% endif %}
+				{% if website %}
+					{% set web = website | trim %}
+					<a class="button {{ 'button--secondary' if contactEmail else 'button--primary' }}" href="{% if not web.startsWith('https://') and not web.startsWith('http://') %}https://{% endif %}{{ web | escape }}">Visit {{ "Facebook" if "facebook.com/" in web else "website" }}</a>
+				{% endif %}
+				{% if contactPhone %}
+					<a class="button button--secondary" href="tel:{{ contactPhone | replace(' ', '') | escape }}">Call {{ contactPhone | escape }}</a>
+				{% endif %}
+				{% if not contactEmail and not contactPhone and not website %}
+					<a class="button button--primary" href="mailto:{{ site.email }}">Ask the Hub about this group</a>
+				{% endif %}
+				{% if contactEmail == site.email %}
+					<a class="button button--secondary" href="{{ site.availabilityUrl }}">Check availability</a>
+				{% endif %}
+			</div>
 		</div>
+		{% if image %}
+			<img class="community-cover{% if page.fileSlug in ['dj-kool-kids-parties', 'girls-cricket', 'flax-tots', 'polly-roberts-pilates'] %} community-poster{% endif %}" src="{{ image | escape }}" alt="{{ title | escape }}">
+		{% endif %}
 	</div>
-
-	<aside class="panel stack">
-		<h2>At a glance</h2>
-		{% if schedule %}
-			<p><strong>When:</strong><br />{{ schedule }}</p>
-		{% endif %}
-		{% if location %}
-			<p><strong>Where:</strong><br />{{ location }}</p>
-		{% endif %}
-		{% if contactEmail %}
-			<p><strong>Email:</strong><br /><a href="mailto:{{ contactEmail }}">{{ contactEmail }}</a></p>
-		{% endif %}
-		{% if contactPhone %}
-			<p><strong>Phone:</strong><br />{{ contactPhone }}</p>
-		{% endif %}
-		{% if website %}
-			<p><strong>Website:</strong><br /><a href="{{ website }}">{{ website }}</a></p>
-		{% endif %}
-	</aside>
+	<div class="community-body prose">{{ content | safe }}</div>
 </article>

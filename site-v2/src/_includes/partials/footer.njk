@@ -1,27 +1,26 @@
-<footer class="site-footer">
-	<div class="shell footer-grid">
-		<div class="stack">
-			<h2>{{ site.name }}</h2>
-			<p>{{ site.tagline }}</p>
-			<p>{{ site.location }} &middot; Charity {{ site.charityNumber }}</p>
+<footer class="foot" data-whatsapp="{{ site.whatsappUrl }}" data-mail="{{ site.email }}">
+	<div class="shell">
+		<div class="foot-main">
+			<div>
+				<h2>Flax Bourton Hub</h2>
+				<p>Old Weston Road, Flax Bourton<br>North Somerset, BS48 1UR</p>
+				<a href="{{ bookingCalendar.mapsUrl | escape }}">Get directions <i class="ico external-icon"></i></a>
+			</div>
+			<nav aria-label="Hiring"><h3>Hire the Hub</h3>
+				<a href="{{ site.availabilityUrl }}">Availability &amp; booking</a><a href="/hire/">Spaces for hire</a>
+				<a href="/hire/gallery/">Photo gallery</a><a href="/hire/terms-and-conditions/">Hire terms</a>
+			</nav>
+			<nav aria-label="Community"><h3>Village life</h3>
+				<a href="/activities/">What’s on</a><a href="/updates/">Village news</a>
+				<a href="/about/">About &amp; trustees</a><a href="/contact/">Find us</a>
+			</nav>
+			<nav aria-label="Support"><h3>Questions?</h3>
+				<a href="/faqs/">Frequently asked questions</a><a href="/documents/">Guides &amp; downloads</a>
+				<a href="/hire/access-and-arrival/#help-on-the-day" data-day-help>Help on the day</a>
+				<a href="{{ site.whatsappUrl }}" rel="noopener noreferrer" target="_blank"><i class="ico wa-icon"></i> Message on WhatsApp</a>
+				<a href="mailto:{{ site.email }}">{{ site.email }}</a>
+			</nav>
 		</div>
-
-		<div class="stack">
-			<h2>Useful links</h2>
-			<ul class="footer-links">
-				<li><a href="{{ site.availabilityUrl }}">Book the Hub</a></li>
-				<li><a href="/activities/">What's On</a></li>
-				<li><a href="/hire/">Hire information</a></li>
-				<li><a href="/documents/">Documents</a></li>
-				<li><a href="/faqs/">FAQs</a></li>
-				<li><a href="/contact/">Contact</a></li>
-			</ul>
-		</div>
-
-		<div class="stack">
-			<h2>Contact</h2>
-			<p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-			<p><a href="{{ site.social.twitter }}">Twitter / X</a></p>
-		</div>
+		<div class="foot-bottom"><span>Flax Bourton Hub &nbsp; · &nbsp; Registered charity {{ site.charityNumber }}</span><a href="#top">Back to top</a></div>
 	</div>
 </footer>

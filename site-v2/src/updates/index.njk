@@ -1,26 +1,31 @@
 ---
 layout: layouts/base.njk
-title: Updates
-description: News and updates from Flax Bourton Hub.
+title: Village news
+description: News from Flax Bourton, local projects and notices for visitors to the Hub.
 ---
-<section class="page-hero page-hero--media">
-	<div class="shell page-hero__grid">
-		<div class="page-hero__inner">
-			<p class="eyebrow">Updates</p>
-			<h1>News from the Hub.</h1>
-			<p class="lead">Announcements, community highlights and practical notices from around the Hub.</p>
+<section class="shell community-news" aria-labelledby="news-title">
+	<header class="community-head">
+		<div>
+			<p class="eyebrow">Flax Bourton</p>
+			<h1 id="news-title">Village news</h1>
 		</div>
-		<div class="page-hero__media" style="background-image: linear-gradient(rgba(19, 93, 76, 0.14), rgba(19, 93, 76, 0.22)), url('/assets/images/update-community.jpg');" aria-hidden="true"></div>
+		<a class="community-more" href="/activities/">See regular groups and classes</a>
+	</header>
+	<div class="community-stories">
+		{% for post in collections.updates %}
+			<article class="community-story">
+				{% if post.data.image %}
+					<img src="{{ post.data.image | escape }}" alt="" {% if not loop.first %}loading="lazy"{% endif %}>
+				{% endif %}
+				<div>
+					<p class="community-date">{{ post.date | readableDate }}</p>
+					<h2><a href="{{ post.url }}">{{ post.data.title | escape }}</a></h2>
+					<p>{{ post.data.summary | trim | escape }}</p>
+					<a class="community-more" href="{{ post.url }}" aria-label="Read {{ post.data.title | escape }}">Read story</a>
+				</div>
+			</article>
+		{% else %}
+			<p>There are no notices at the moment. <a href="/activities/">Browse our regular activities</a>.</p>
+		{% endfor %}
 	</div>
-</section>
-
-<section class="shell section listing">
-	{% for post in collections.updates %}
-		<article class="card listing-card stack">
-			<p class="meta">{{ post.date | readableDate }}</p>
-			<h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
-			<p>{{ post.data.summary }}</p>
-			<a class="button button--secondary" href="{{ post.url }}">Read update</a>
-		</article>
-	{% endfor %}
 </section>
