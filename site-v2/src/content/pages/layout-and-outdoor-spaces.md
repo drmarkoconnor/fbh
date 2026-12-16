@@ -7,7 +7,7 @@ sectionLabel: Hire guide
 ---
 <p>
   <a class="button button--primary" href="/assets/docs/hall-floor-plan.pdf">Floor plan (PDF)</a>
-  <a class="button button--secondary" href="/assets/docs/outside-space-guidance.pdf">Outdoor plan (PDF)</a>
+  <a class="button button--secondary" href="#outdoor-space">What’s included outside?</a>
 </p>
 
 ## Inside the building
@@ -16,17 +16,19 @@ The main hall is approximately 15.5 m long and 9 m wide. The smaller meeting roo
 
 [See the hall and meeting room photos](/hire/gallery/) or [check the equipment list](/hire/facilities-and-equipment/). Request extra furniture, crockery or storage access in advance.
 
-## Immediately outside the hall
+<h2 id="outdoor-space" style="scroll-margin-top: 8rem">What outdoor space comes with hall hire?</h2>
 
-The Parish Council’s guidance identifies the square of grass by the entrance and a three-metre strip around the building as areas that may be included with hall hire. Keep the public path clear. Please [check the precise area and your plans with the team](/contact/) before arranging outdoor activities or equipment.
+Hall hire can include **the square of grass by the main entrance and a three-metre margin around the hall**. Please keep the public footpath clear at all times.
 
-## The field and pitch
+**Planning an outdoor activity or bringing equipment?** [Check the area with the Hub team](/contact/) before you book a supplier. The aerial view below is a guide only. The coloured lines do not mark exact boundaries.
 
-The wider field belongs to Flax Bourton Parish Council and is unavailable for private parties or overflow from the hall. The Council considers organised community events separately. Ask about permission, supervision and insurance before making plans.
+## The field and football pitch
 
-The marked pitch requires a separate booking. It is for matches or training by organised teams registered with a recognised sporting association.
+The wider field is outside your hall booking. You cannot use it for a private party or as extra space for guests. Flax Bourton Parish Council considers requests for organised community events separately.
 
-## Outdoor plan
+The marked football pitch requires a separate booking. Only organised teams registered with a recognised sporting association can hire it for matches or training.
+
+## Aerial view
 
 <img src="/assets/images/outside-space-guidance-final-overlay.jpg" alt="Aerial plan marking the area immediately around the Hub, the booked sports pitch and the wider field." loading="lazy">
 

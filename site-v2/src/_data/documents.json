@@ -37,11 +37,11 @@
 			"downloadLabel": "Download PDF"
 		},
 		{
-			"title": "Outdoor space plan",
-			"description": "See where the hall grounds end and the playing field begins. Check the layout guide before planning an outdoor activity.",
-			"url": "/assets/docs/outside-space-guidance.pdf",
-			"type": "PDF",
-			"ctaLabel": "Download PDF"
+			"title": "Outdoor space and hall hire",
+			"description": "Check which grass areas you can use, where to keep the path clear and when you need separate permission.",
+			"url": "/hire/layout-and-outdoor-spaces/#outdoor-space",
+			"type": "Hire guide",
+			"ctaLabel": "Read outdoor guidance"
 		},
 		{
 			"title": "Sound and lighting guide",
