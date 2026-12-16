@@ -7,6 +7,7 @@ module.exports = function (eleventyConfig) {
 		eleventyConfig.ignores.add('src/admin/**')
 		eleventyConfig.ignores.add('src/content/pages/trustee-editing.md')
 	}
+	if (process.env.CONTEXT !== 'deploy-preview') eleventyConfig.ignores.add('src/access-email/**')
 	eleventyConfig.addGlobalData('isPreview', ['deploy-preview', 'branch-deploy'].includes(process.env.CONTEXT))
 	eleventyConfig.addFilter('jsonScript', data => JSON.stringify(data).replace(/</g, '\\u003c'))
 	const { whatsappUrl } = require('./src/_data/site.json')
