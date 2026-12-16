@@ -65,7 +65,7 @@ function lookupHubTopic(query) {
 	if (/\b(pets?|dogs?|animals?)\b/.test(q)) return answer("pets")
 	if (/\b(park(?:ing)?|drop off|accessible|accessibility|wheelchair|step free|disabled)\b/.test(q))
 		return answer("parking")
-	if (/\b(projectors?|projection screen)\b/.test(q)) return answer("projector")
+	if (/\b(projectors?|(?:projection |presentation )?screens?)\b/.test(q)) return answer("projector")
 	if (/\b(viewing|view the (?:hub|hall)|visit the (?:hub|hall)|look (?:round|around)|see the hall|tour)\b/.test(q))
 		return answer("visits")
 	if (/\b(exception\w*|permission|special arrangements?|waive\w*|approv\w*|extend\w*|licen[cs]\w*|insurance|early|midnight|complaint|broken|after 11|past 11|damag\w*)\b/.test(q))
