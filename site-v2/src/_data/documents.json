@@ -14,9 +14,7 @@
 			"description": "See what’s in the kitchen and how many chairs, tables and place settings are available.",
 			"url": "/hire/facilities-and-equipment/",
 			"type": "Hire guide",
-			"ctaLabel": "Read guide",
-			"downloadUrl": "/assets/docs/hall-and-kitchen-facilities.pdf",
-			"downloadLabel": "Download PDF"
+			"ctaLabel": "View equipment list"
 		},
 		{
 			"title": "Layout and outdoor spaces",
