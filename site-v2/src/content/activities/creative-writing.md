@@ -1,16 +1,16 @@
 ---
 title: Creative Writing
-summary: A local writing group idea for anyone interested in fiction, short
-  stories, memoir or developing a writing practice.
+summary: Explore the craft of writing through short stories, poetry, novels and memoir.
 order: 4
 featured: true
-schedule: Flexible; timing can be agreed by the group
+schedule: Times agreed with the group
 location: Flax Bourton Hub
 contactEmail: writing@markoconnor.ai
-contactPhone: 07970 386379 see
-website: www.shortstory.ink
+contactPhone: "07970 386379"
+website: https://shortstory.ink
 image: /assets/images/uploads/us-30.jpg
 ---
-Creative Writing covers short stories, poetry, novels and life writing ( memoir/autobiography) - the groups focusses on short story writing as a means of exploring the craft of creative writing
 
-All writers enjoy free membership to www.shortstory.ink
+The group uses short stories to explore the craft of writing, whether you’re working on fiction, poetry or a story from your own life.
+
+Group members also get free membership of [ShortStory.ink](https://shortstory.ink).

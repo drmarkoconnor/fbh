@@ -1,0 +1,32 @@
+---
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Proposed access email | Flax Bourton Hub</title>
+<style>
+@font-face{font-family:DM;src:url(/assets/fonts/dm-sans.woff2)}*{box-sizing:border-box}body{font:16px/1.5 DM,Arial,sans-serif;background:#eff4f1;color:#18383e;margin:0}main{max-width:680px;margin:auto;padding:28px 14px}header{padding:0 8px 12px}small{font-weight:700;letter-spacing:.12em;color:#00634c}h1{font-size:1.7rem;line-height:1.2;margin:8px 0}article{background:white;padding:clamp(16px,5vw,36px);border-radius:18px;box-shadow:0 3px 16px #1034440c}h2{font-size:1.1rem;border-bottom:1px solid #dde7e5;padding-bottom:14px;margin:0}a{color:#00634c;font-weight:bold}section{background:#eaf6f0;padding:16px;border-radius:10px}section p{margin:0}img{width:116px;display:block}aside{display:flex;gap:16px;align-items:center}button{font:inherit;cursor:pointer;padding:9px 15px;border-radius:30px;background:white;border:1px solid #00634c;color:#00634c;margin:0 5px 6px 0}button[aria-pressed=true]{background:#00634c;color:white}@media(max-width:510px){aside{flex-direction:column;align-items:start}}
+</style></head>
+<body><main><header><small>FLAX BOURTON HUB · FOR REVIEW</small>
+<h1>Proposed access email</h1>
+<p>Choose a key box to see the email a hirer would receive. The private codes are shown as placeholders.</p>
+<button type="button" aria-pressed="true">Top box only</button><button type="button" aria-pressed="false">Bottom box</button></header>
+<article><h2>Flax Bourton Hub – access details for [date]</h2>
+<p>Dear [name],</p>
+<p>Here are your access details for Flax Bourton Hub on [date], from [start time] to [finish time]. Please save this email before you arrive and share the codes only with the person opening and locking up.</p>
+<section><p><strong id="key">Top key box (front door only)</strong> &nbsp; [key box code]</p><p><strong>Alarm</strong> &nbsp; [alarm code]</p></section>
+<p>The key boxes are on the post outside the main entrance. Use the <b class="box">top</b> box. Pull down the flap, line up the code on the bottom row and press both side buttons. Inside the hall, enter the alarm code on the panel to your right.</p>
+<p>To set the alarm when leaving, enter the same alarm code and press the tick button. Lock the door, return the key to the <b class="box">top</b> box and scramble the numbers.</p>
+<p><a href="/hire/access-and-arrival/">Read the hirer’s guide</a><br>The guide covers kitchen equipment, tables and chairs, outdoor space, sound and lighting, cleaning and locking up.</p>
+<section><aside><p><strong>Need help on the day?</strong><br><a href="{{ site.whatsappUrl }}">Message the Hub on WhatsApp</a> or scan the QR code. Please include your name, booking time and what’s gone wrong. Leave out the codes. Messages only, please.</p>
+<a href="{{ site.whatsappUrl }}"><img src="/assets/images/hub-whatsapp.png" alt="Open WhatsApp"></a></aside></section>
+<p>We may not see messages straight away. If anyone is in immediate danger, call 999.</p>
+<p>Best wishes,<br>Row<br>Flax Bourton Hub bookings coordinator</p></article></main>
+<script>
+const buttons=document.querySelectorAll('button')
+buttons.forEach((button,i)=>button.onclick=()=>{
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)))
+ document.querySelectorAll('.box').forEach(b=>b.textContent=i?'bottom':'top')
+ document.querySelector('#key').textContent=i?'Bottom key box (all keys)':'Top key box (front door only)'
+})
+</script></body></html>

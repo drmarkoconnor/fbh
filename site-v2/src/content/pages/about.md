@@ -1,26 +1,16 @@
 ---
 layout: layouts/page.njk
-title: Trustees and the Hub
+title: About the Hub
 permalink: /about/
-sectionLabel: About
-intro: Learn how the Hub is stewarded, why it matters in village life and who looks after it on behalf of the community.
-pageHeroImage: /assets/images/uploads/us-30.jpg
+sectionLabel: Our charity
+intro: Local volunteers look after Flax Bourton’s village hall, a place for neighbours to meet, learn and celebrate.
+pageHeroImage: /assets/images/fbh-78.jpg
 showTrustees: true
 ---
+## A hall for the village
 
-The Flax Bourton Hub is a modern, well-equipped village building and associated field in North Somerset. It exists as a practical community space: somewhere to meet, organise, celebrate, exercise, learn and support village life.
+The hall was built as part of the Farleigh Green development. Today it hosts everything from toddler groups and Pilates to birthday parties, parish meetings and polling days.
 
-Historically, the facility was created as part of the development of the surrounding housing estate and has gone on to provide a much broader role in the life of Flax Bourton. Activities, family events, community gatherings and local initiatives all depend on it being easy to find, easy to understand and easy to book.
+Flax Bourton Hub is a registered charity (1195804). The trustees manage the hall and work with the Parish Council, which owns the adjoining field.
 
-The Hub is now managed as a charity, working with local volunteers and the Parish Council to keep the facility inclusive, useful and financially sustainable.
-
-## How the Hub is run
-
-- Trustees oversee the running of the Hub and its long-term direction.
-- The charity works to keep the building welcoming, practical and financially sustainable.
-- The Hub supports activities, family events, local organisations and wider village life.
-- Clear public information helps residents and hirers understand how to use the venue well.
-
-## Trustee information
-
-Trustee names, roles and biographies can be shared here so visitors can see who is responsible for the Hub and how the charity is stewarded.
+[Read the community consultation](/documents/) or [get in touch](/contact/) if you have an idea for the Hub.

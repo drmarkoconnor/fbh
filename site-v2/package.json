@@ -1,8 +1,9 @@
 {
   "name": "site-v2",
   "version": "1.0.0",
-  "description": "Flax Bourton Hub phase 1 overhaul site",
+  "description": "Flax Bourton Hub village hall website",
   "scripts": {
+    "test": "node --test test/*.js test/*.mjs",
     "dev": "eleventy --serve",
     "build": "eleventy",
     "cms": "cd .. && site-v2/node_modules/.bin/decap-server"
@@ -12,6 +13,12 @@
   "license": "ISC",
   "devDependencies": {
     "@11ty/eleventy": "^3.1.6",
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "bootstrap-icons": "^1.13.2",
     "decap-server": "^3.9.0"
+  },
+  "dependencies": {
+    "@netlify/blobs": "10.7.13"
   }
 }

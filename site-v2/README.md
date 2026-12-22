@@ -1,41 +1,22 @@
-# Flax Bourton Hub v2
+# Flax Bourton Hub
 
-This folder contains the phase 1 rebuild of the Flax Bourton Hub site.
+The Eleventy website lives in this folder. Netlify builds it using the root `netlify.toml`.
 
-The repository root is intentionally slim. Netlify builds from this folder via
-the root `netlify.toml`, so future development should happen here unless the
-deployment model changes.
+## Running the site
 
-## Local development
+Run `npm ci` from `site-v2` with Node 20 or later. Run `npm test` to check FAQ matching and the optional WhatsApp webhook with offline fixtures. Run `npm run dev` to browse the site at http://127.0.0.1:8080. To edit locally, also run `npm run cms` in another terminal and open `/admin/`.
 
-1. `npm install`
-2. `npm run dev`
-3. `npm run cms`
+## Reviewing changes
 
-The site preview runs on `http://127.0.0.1:8080` and the local CMS proxy runs on `http://127.0.0.1:8081`.
+Use a Netlify Deploy Preview on a pull request. On a clean checkout, `CONTEXT=deploy-preview npm run build` produces the review version in `dist/`. This build omits the CMS and trustee editing page and asks search engines to skip indexing. A preview link is shareable. It is not password protection. Keep private information out of the site.
 
-Run commands from this `site-v2/` directory so local builds use the locked
-Eleventy dependency rather than any globally installed `eleventy` binary.
+The live booking calendar and WhatsApp links work in previews. Do not submit a booking or send a message during a routine check. Leave the pull request in draft until the Hub approves publication.
 
-## Live trustee access
+## Updating the website
 
-The live admin is configured for **Decap CMS + Netlify Identity + Git Gateway**:
+The live editing service uses Decap CMS, Netlify Identity and Git Gateway. Existing trustees can sign in at `/admin/`. The activities, updates, guides, documents, trustee profiles and FAQ content stay in this repository. Keep FAQ identifiers stable for existing links. Review any answer against the current hire documents. Use the referral flag for enquiries requiring a decision.
 
-1. deploy the repository via Netlify using the root `netlify.toml`;
-2. enable **Identity** in the Netlify site settings;
-3. enable **Git Gateway** in the same Netlify settings area;
-4. invite trustees by email from the Netlify Identity panel;
-5. give trustees the `/admin/` URL so they can log in with email/password and edit content.
-
-Local development still uses `local_backend: true`, so the `npm run cms` proxy remains the right workflow when testing changes on a machine.
-
-## Current phase 1 scope
-
-- modernised information architecture;
-- trustee-editable updates and activities;
-- structured FAQs, documents and trustee profile data;
-- improved accessibility and lighter assets;
-- third-party booking kept in place for safety.
+The [WhatsApp guide](docs/whatsapp.md) covers click-to-chat links, phone shortcuts and the optional Meta test-number integration. No API credentials are needed for visitor questions on the website.
 
 ## Cleanup handoff
 

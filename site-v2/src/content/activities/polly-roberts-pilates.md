@@ -1,24 +1,21 @@
 ---
 title: Polly Roberts Pilates
-summary: >+
-  A range of Pilates classes to suit all abilities. 
-
-
-  Pilates involves continuous flowing movement, posture, co-ordination, strength, breathing and precision.
-
+summary: Pilates for a range of abilities, including physio-led classes and Healthy Bones.
 order: 6
 featured: true
+schedule: Thursdays, 6.30–8.30pm and Fridays, 9.30am–12.25pm
 location: Flax Bourton Hub
 contactEmail: pollyrobertsphysio@gmail.com
-website: pollyrobertsmovement.co.uk
+website: https://pollyrobertsmovement.co.uk
 image: /assets/images/uploads/polly7.jpeg
 ---
-Thursday 6.30pm-8.30pm - enquire for details
 
-Friday 9.30am-10.25am - Physio-led Pilates - mixed level
+**Booking is essential.** Contact Polly for details of the Thursday evening sessions.
 
-Friday 10.30am-11.25am - Healthy bones Physio-led Pilates (for clients with osteoporosis or osteopenia)
+## Friday classes
 
-Friday 11.30am-12.25pm - Physio-led Pilates - mixed level
+- **9.30–10.25am** mixed-level, physio-led Pilates
+- **10.30–11.25am** Healthy Bones, a physio-led class for people with osteoporosis or osteopenia
+- **11.30am–12.25pm** mixed-level, physio-led Pilates
 
-**Booking Essential**
+The sessions combine flowing movement, posture, co-ordination, strength, breathing and precision.

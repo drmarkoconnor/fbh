@@ -1,15 +1,12 @@
 ---
 title: Team Meetings & Away Days
-summary: The Hub is also a practical venue for work meetings, local groups and
-  planning sessions.
+summary: Hire space for work meetings, charity events and community planning days.
 order: 10
 featured: true
-schedule: Flexible, subject to booking availability
+schedule: By arrangement, subject to availability
 location: Flax Bourton Hub
 contactEmail: bookings@flaxbourtonhub.org
 image: /assets/images/activity-meetings.jpg
 ---
 
-Alongside regular classes and family events, the Hub can support business meetings, charity sessions and community planning days.
-
-Keeping this information alongside community activities makes the site more useful for a wider range of visitors without splitting the experience across too many pages.
+For up to eight people, take a look at the [meeting room and hall gallery](/hire/gallery/). For a larger group, [compare the spaces](/hire/) and tell us how many people you expect and what equipment you’ll need.

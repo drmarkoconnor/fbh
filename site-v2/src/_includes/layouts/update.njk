@@ -1,22 +1,16 @@
 ---
 layout: layouts/base.njk
 ---
-<article class="page-hero article-hero">
-	<div class="shell page-hero__inner">
-		<p class="eyebrow">Hub update</p>
-		<h1>{{ title }}</h1>
-		<p class="meta">{{ date | readableDate }}</p>
-		{% if summary %}
-			<p class="lead">{{ summary }}</p>
-		{% endif %}
-	</div>
-</article>
-
-<section class="shell section article">
+<article class="shell community-article">
+	<header>
+		<a href="/updates/" class="community-back">Village news</a>
+		<p class="community-date">{{ date | readableDate }}</p>
+		<h1>{{ title | escape }}</h1>
+		{% if summary %}<p class="lead">{{ summary | trim | escape }}</p>{% endif %}
+	</header>
 	{% if image %}
-		<img class="feature-image" src="{{ image }}" alt="{{ title }}" />
+		<img class="community-article-image" src="{{ image | escape }}" alt="">
 	{% endif %}
-	<div class="prose">
-		{{ content | safe }}
-	</div>
-</section>
+	<div class="community-body prose">{{ content | safe }}</div>
+	<a class="community-more" href="/updates/">More village news</a>
+</article>
