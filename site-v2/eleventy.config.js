@@ -1,5 +1,5 @@
 module.exports = function (eleventyConfig) {
-	eleventyConfig.addPassthroughCopy({ 'src/assets': 'assets' })
+	eleventyConfig.addPassthroughCopy({ 'src/assets': 'assets', 'src/_redirects': '_redirects' })
 	// A preview is read-only. Only a production build should expose the live CMS.
 	if (!['deploy-preview', 'branch-deploy'].includes(process.env.CONTEXT)) {
 		eleventyConfig.addPassthroughCopy({ 'src/admin': 'admin' })
