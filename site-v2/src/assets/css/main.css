@@ -239,7 +239,7 @@ body:has(dialog[open]){overflow:hidden}
 	.contact-page,.about-pair{grid-template-columns:1fr;gap:2rem}
 	.contact-image,.about-pair img{max-width:36rem}
 }
-@media(max-width:710px){
+@media(max-width:720px){
 	.book-link .ico,.book-link span:not(.short){display:none}
 	.book-link .short{display:inline}
 }

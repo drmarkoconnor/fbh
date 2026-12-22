@@ -1,55 +1,33 @@
 ---
-layout: layouts/page.njk
 title: Trustee editing guide
 permalink: /trustee-editing/
+layout: layouts/page.njk
 sectionLabel: Trustee guide
-intro: A simple handover guide for publishing routine content without developer involvement.
+intro: How to add village news, change a page and check what visitors see.
 ---
 
-The new site is designed so trustees can manage day-to-day content updates directly.
+[Open the Hub admin area](/admin/) and sign in with your usual trustee account.
 
-## What can be edited
+## Add a news story
 
-- updates and articles;
-- activities and schedules;
-- FAQs;
-- document links and summaries;
-- trustee profiles.
+1. Choose **Updates** and create a new entry.
+2. Enter a short **Title** and a one or two sentence **Summary**. Both appear in Village news and at the top of the article.
+3. Set **Publish date** to the date you want displayed. A future date does not delay publication.
+4. Add a **Hero image** if you have one. A landscape image works best. Include any important information from the image in the text.
+5. Write the **Body** without repeating the title or summary. If you are pasting Markdown, switch the body editor to Markdown first.
+6. Check the text and links. Publish only when the entry is ready for everyone to read.
 
-## Local development workflow
+## Change an existing page
 
-If you are reviewing or testing the site locally:
+- **Updates** holds the existing news stories.
+- **Activities** contains the groups, classes, schedules and organiser details. Use the featured option to show a group on the homepage.
+- **Key pages** includes the homepage, hire information, arrival instructions and other guides.
+- **Structured content** includes FAQs, documents and trustee profiles. Keep existing FAQ identifiers unchanged so links still work.
 
-1. Run `npm install` inside `site-v2/`.
-2. Run `npm run dev` to start the site preview.
-3. Run `npm run cms` to start the local CMS proxy.
-4. Open `/admin/` in the browser and edit content.
+Keep access and alarm codes, private booking details and personal contact numbers out of public hire instructions, images and attachments.
 
-## Live trustee login
+## Check a published change
 
-For the live site, trustees can use an email/password login rather than GitHub accounts.
+Allow a few minutes for the site to update, then refresh the page on your phone. For a new story, check [Village news](/updates/), open the article and test its links. The three most recent stories also appear on the [homepage](/).
 
-1. Deploy the site to Netlify.
-2. Enable **Netlify Identity**.
-3. Enable **Git Gateway**.
-4. Invite each trustee by email.
-5. Send trustees the `/admin/` link so they can sign in and edit content.
-
-Git still sits behind the scenes, but trustees do not need direct repository access for normal editing.
-
-## Rollout checklist
-
-- enable Netlify Identity and Git Gateway;
-- invite the initial trustee editors;
-- add the remaining operational documents and trustee profiles;
-- review key pages for accessibility and plain-English wording;
-- confirm who approves updates before publishing;
-- test the live admin login flow before launch.
-
-## Current status
-
-The local trustee admin is already live in development, and the intended live path is now email/password access through Netlify Identity and Git Gateway.
-
-## Looking ahead
-
-If the Hub later needs booking workflows, finance data, reporting, marketing automation or wider operational tooling, that should become a separate custom application with its own database. This content admin can remain the lightweight publishing layer until then.
+If an edit does not appear straight away, check the entry in the admin area before creating another copy.

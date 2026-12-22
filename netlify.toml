@@ -5,3 +5,10 @@
 
 [build.environment]
   NODE_VERSION = "20"
+
+# Older hirer emails link to the old outdoor plan. Keep those links useful.
+[[redirects]]
+  from = "/assets/docs/outside-space-guidance.pdf"
+  to = "/hire/layout-and-outdoor-spaces/#outdoor-space"
+  status = 301
+  force = true
