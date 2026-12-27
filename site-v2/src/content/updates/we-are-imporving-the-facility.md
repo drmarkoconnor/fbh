@@ -1,9 +1,11 @@
 ---
 title: We are improving the facility!
-summary: New Outside Toilet Facility for Sports Users Coming in September
+summary: The plans for the Hub’s outside toilet and how it will help visiting sports teams.
 date: 2026-08-21
 image: /assets/images/uploads/umit-yildirim-9ob46apmbc4-unsplash.jpg
 ---
+**Update, 27 December 2026** — The outside toilet is now open for booked sports sessions. [Read the opening announcement](/updates/outside-toilet/) or [go straight to the hirers’ checklist](/hire/access-and-arrival/#outside-toilet).
+
 ## New Outside Toilet Facility for Sports Users
 
 Work is now under way on a new outside toilet at the Hub, which we hope will be ready to open by **mid-September**.

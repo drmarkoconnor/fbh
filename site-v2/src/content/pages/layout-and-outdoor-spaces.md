@@ -28,6 +28,8 @@ The wider field is outside your hall booking. You cannot use it for a private pa
 
 The marked football pitch requires a separate booking. Only organised teams registered with a recognised sporting association can hire it for matches or training.
 
+If you’re hiring the pitch, read the [outside toilet guide for sports teams](/hire/access-and-arrival/#outside-toilet) before your session.
+
 ## Aerial view
 
 <img src="/assets/images/outside-space-guidance-final-overlay.jpg" alt="Aerial plan marking the area immediately around the Hub, the booked sports pitch and the wider field." loading="lazy">

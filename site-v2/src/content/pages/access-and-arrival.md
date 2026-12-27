@@ -3,19 +3,20 @@ layout: layouts/page.njk
 title: Access and arrival
 permalink: /hire/access-and-arrival/
 sectionLabel: Hire guide
-intro: What to expect before your booking, how access works on the day, and the checks to complete when you leave.
+intro: How to open and lock up the hall, what to check before you leave and how to use the outside toilet for sports field hires.
 ---
 
 <nav class="actions" aria-label="Hirer shortcuts">
   <a class="button button--primary" href="/hire/facilities-and-equipment/#kitchen">Kitchen equipment</a>
   <a class="button button--secondary" href="/hire/layout-and-outdoor-spaces/#outdoor-space">Outdoor space</a>
+  <a class="button button--secondary" href="#outside-toilet">Outside toilet</a>
   <a class="button button--secondary" href="/guides/">Sound and lighting</a>
   <a class="button button--secondary" href="#leaving">Leaving checklist</a>
 </nav>
 
-[Download the arrival guide](/assets/docs/hall-access-and-arrival-guide.pdf) if you want an offline copy. Save your private access email separately.
+[Download the hall arrival guide](/assets/docs/hall-access-and-arrival-guide.pdf) if you want an offline copy. Save your private access email separately.
 
-## Before your hire
+## Before your hall hire
 
 - We normally email your access codes about three weeks before your hire. Keep them private.
 - For help during your hire, [message us on WhatsApp](#help-on-the-day).
@@ -51,6 +52,37 @@ intro: What to expect before your booking, how access works on the day, and the 
 - Return the keys to the correct box.
 - Scramble or reset the visible code so the keys cannot be accessed.
 - [Report any breakages or damage on WhatsApp](https://wa.me/message/FPPQW4O6NWC5D1).
+
+<h2 id="outside-toilet" style="scroll-margin-top: 8rem">Outside toilet – sports field hires</h2>
+
+The outside toilet is for authorised sports teams, their players, officials and spectators **during confirmed bookings only**. It is closed to the general public. A field booking does not give you access to the hall.
+
+### Before your session
+
+- Nominate one responsible adult to manage access throughout the booking.
+- Follow the private access instructions sent to your team. Share the key box code only with adults authorised by the Hub.
+- Unlock the toilet and check that it is clean, usable and stocked with toilet roll and soap.
+
+### During your session
+
+- The responsible adult must stay on site, keep the key with them and be ready to help anyone who needs assistance.
+- If the keyholder needs to leave, they must hand the key and responsibility directly to another authorised adult.
+- Report damage, faults or missing supplies promptly. Stop using the toilet if it is unsafe.
+
+### Before leaving
+
+1. Check that nobody is inside, then go in and inspect the toilet.
+2. Sweep up mud with the brush provided and take away rubbish. Leave the toilet clean and tidy.
+3. Collect litter, bottles and equipment from the surrounding area.
+4. Lock the door and check it is secure. Return the key as instructed. If using the key box, close it and scramble the code.
+
+The Hub arranges routine cleaning and replenishes supplies. You do not need to bring cleaning products.
+
+### Need help during your hire?
+
+[Message the Hub on WhatsApp]({{ site.whatsappUrl }}). Include your name, team, booking time and a brief description of the problem. **Leave out access codes.**
+
+Replies may take time. If anyone is in immediate danger, **call 999**.
 
 ## Questions before the day?
 
